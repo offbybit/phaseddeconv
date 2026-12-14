@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [
-    {name = "PhasedDeconv Contributors"}
+    {name = "Jie Liu", email = "lingbulingtu@gmail.com"}
 ]
 keywords = ["nanopore", "direct-rna", "rna004", "dorado", "epitranscriptomics", "m6A", "m5C", "pseudouridine", "deconvolution"]
 classifiers = [
