@@ -4,6 +4,8 @@ on:
   push:
     tags:
       - "v*"
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -22,12 +24,12 @@ jobs:
             asset_name: phaseddeconv-rs-linux-x86_64
             bin_name: phaseddeconv-rs
             ext: tar.gz
-          - os: macos-14
+          - os: macos-latest
             target: aarch64-apple-darwin
             asset_name: phaseddeconv-rs-macos-arm64
             bin_name: phaseddeconv-rs
             ext: tar.gz
-          - os: macos-14
+          - os: macos-latest
             target: x86_64-apple-darwin
             asset_name: phaseddeconv-rs-macos-x86_64
             bin_name: phaseddeconv-rs
@@ -50,7 +52,7 @@ jobs:
       - name: Run Rust unit tests (native host)
         if: matrix.target != 'x86_64-apple-darwin'
         working-directory: rust
-        run: cargo test --locked || cargo test
+        run: cargo test
 
       - name: Build release binary (zero crates, zero C/DLL deps)
         working-directory: rust
@@ -92,7 +94,7 @@ jobs:
   publish-release:
     name: Publish GitHub Release & SHA256SUMS
     needs: build
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'release'
     runs-on: ubuntu-latest
     steps:
       - name: Download all platform artifacts
