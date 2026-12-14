@@ -1,266 +1,271 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="780" viewBox="0 0 1140 780">
-<rect x="0" y="0" width="1140" height="780" fill="#FFFFFF"/>
-<text x="24.00" y="28.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14.0" font-weight="bold" fill="#111827" text-anchor="start">Figure 5. Single-Molecule Cis Coupling Biophysical &amp; Simpson&#x27;s-Paradox Controls (65,509 GLORI-Validated Pairs)</text>
-<text x="24.00" y="58.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">A</text>
-<text x="44.00" y="58.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1F2937" text-anchor="start">Single-Nucleotide Profile (d = 4–12 nt): Sharp d = 4 Constriction Exclusion</text>
-<line x1="78.00" y1="306.00" x2="543.00" y2="306.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="71.00" y="309.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">-1.5</text>
-<line x1="78.00" y1="259.33" x2="543.00" y2="259.33" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="71.00" y="262.83" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">-1.0</text>
-<line x1="78.00" y1="212.67" x2="543.00" y2="212.67" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="71.00" y="216.17" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">-0.5</text>
-<line x1="78.00" y1="166.00" x2="543.00" y2="166.00" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4,3"/>
-<text x="71.00" y="169.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.0</text>
-<line x1="78.00" y1="119.33" x2="543.00" y2="119.33" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="71.00" y="122.83" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.5</text>
-<line x1="78.00" y1="96.00" x2="78.00" y2="306.00" stroke="#1F2937" stroke-width="1.2"/>
-<line x1="78.00" y1="306.00" x2="543.00" y2="306.00" stroke="#1F2937" stroke-width="1.2"/>
-<text x="34.00" y="201.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="bold" fill="#1F2937" text-anchor="middle" transform="rotate(-90 34.00 201.00)">Median log2(OR)</text>
-<rect x="80.00" y="96.00" width="250.50" height="210.00" rx="0" fill="#FEF2F2" stroke="none" stroke-width="1" fill-opacity="0.65"/>
-<text x="90.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#991B1B" text-anchor="start">Pore window (d = 4–8 nt)</text>
-<polyline points="103.83,280.59 155.50,166.34 207.17,160.26 258.83,166.00 310.50,119.26 362.17,137.61 413.83,150.45 465.50,150.26 517.17,187.01" fill="none" stroke="#0072B2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="103.83" cy="280.59" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="155.50" cy="166.34" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="207.17" cy="160.26" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="258.83" cy="166.00" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="310.50" cy="119.26" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="362.17" cy="137.61" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="413.83" cy="150.45" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="465.50" cy="150.26" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="517.17" cy="187.01" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<polyline points="103.83,253.23 155.50,151.33 207.17,148.88 258.83,141.45 310.50,126.50 362.17,135.72 413.83,151.52 465.50,142.59 517.17,167.86" fill="none" stroke="#004C77" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
-<circle cx="103.83" cy="253.23" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="155.50" cy="151.33" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="207.17" cy="148.88" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="258.83" cy="141.45" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="310.50" cy="126.50" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="362.17" cy="135.72" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="413.83" cy="151.52" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="465.50" cy="142.59" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="517.17" cy="167.86" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<polyline points="103.83,206.74 155.50,166.00 207.17,133.34 258.83,184.52 310.50,166.53 362.17,135.50 413.83,136.07 465.50,138.45 517.17,164.80" fill="none" stroke="#D55E00" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="103.83" cy="206.74" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="155.50" cy="166.00" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="207.17" cy="133.34" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="258.83" cy="184.52" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="310.50" cy="166.53" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="362.17" cy="135.50" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="413.83" cy="136.07" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="465.50" cy="138.45" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="517.17" cy="164.80" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<polyline points="103.83,190.11 155.50,174.05 207.17,138.12 258.83,148.09 310.50,161.38 362.17,130.94 413.83,163.59 465.50,147.94 517.17,155.41" fill="none" stroke="#9A3412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
-<circle cx="103.83" cy="190.11" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="155.50" cy="174.05" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="207.17" cy="138.12" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="258.83" cy="148.09" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="310.50" cy="161.38" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="362.17" cy="130.94" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="413.83" cy="163.59" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="465.50" cy="147.94" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="517.17" cy="155.41" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="103.83" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1F2937" text-anchor="middle">4</text>
-<text x="155.50" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">5</text>
-<text x="207.17" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">6</text>
-<text x="258.83" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">7</text>
-<text x="310.50" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">8</text>
-<text x="362.17" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">9</text>
-<text x="413.83" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">10</text>
-<text x="465.50" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">11</text>
-<text x="517.17" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1F2937" text-anchor="middle">12</text>
-<text x="310.50" y="337.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#374151" text-anchor="middle">Inter-site Distance d (nt) — HG002 d=4: 89.7% OR &lt; 1 (n=29)</text>
-<line x1="223.00" y1="108.00" x2="239.00" y2="108.00" stroke="#0072B2" stroke-width="2.2"/>
-<text x="243.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 Raw</text>
-<line x1="305.00" y1="108.00" x2="321.00" y2="108.00" stroke="#004C77" stroke-width="2.2" stroke-dasharray="4,3"/>
-<text x="325.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 CMH-Q</text>
-<line x1="387.00" y1="108.00" x2="403.00" y2="108.00" stroke="#D55E00" stroke-width="2.2"/>
-<text x="407.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR Raw</text>
-<line x1="469.00" y1="108.00" x2="485.00" y2="108.00" stroke="#9A3412" stroke-width="2.2" stroke-dasharray="4,3"/>
-<text x="489.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR CMH-Q</text>
-<text x="590.00" y="58.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">B</text>
-<text x="610.00" y="58.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1F2937" text-anchor="start">Distance Decay to d = 2,000 nt: Transcript Baseline vs Exon-Scale Excess</text>
-<line x1="646.00" y1="285.00" x2="1114.00" y2="285.00" stroke="#9CA3AF" stroke-width="1.1"/>
-<text x="639.00" y="288.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.0</text>
-<line x1="646.00" y1="243.00" x2="1114.00" y2="243.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="639.00" y="246.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.1</text>
-<line x1="646.00" y1="201.00" x2="1114.00" y2="201.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="639.00" y="204.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.2</text>
-<line x1="646.00" y1="159.00" x2="1114.00" y2="159.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="639.00" y="162.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.3</text>
-<line x1="646.00" y1="117.00" x2="1114.00" y2="117.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="639.00" y="120.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#6B7280" text-anchor="end">+0.4</text>
-<line x1="646.00" y1="96.00" x2="646.00" y2="306.00" stroke="#1F2937" stroke-width="1.2"/>
-<line x1="646.00" y1="306.00" x2="1114.00" y2="306.00" stroke="#1F2937" stroke-width="1.2"/>
-<text x="602.00" y="201.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="bold" fill="#1F2937" text-anchor="middle" transform="rotate(-90 602.00 201.00)">Median log2(OR)</text>
-<line x1="646.00" y1="186.85" x2="1114.00" y2="186.85" stroke="#0072B2" stroke-width="1.2" stroke-dasharray="3,3" stroke-opacity="0.7"/>
-<text x="1110.00" y="198.85" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#004C77" text-anchor="end">Clonal HG002 far floor (+0.234)</text>
-<polyline points="685.00,285.00 763.00,199.19 841.00,158.58 919.00,132.71 997.00,150.10 1075.00,192.26" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="685.00" cy="285.00" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="763.00" cy="199.19" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="841.00" cy="158.58" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="919.00" cy="132.71" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="997.00" cy="150.10" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1075.00" cy="192.26" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<polyline points="685.00,215.66 763.00,181.89 841.00,155.43 919.00,146.74 997.00,159.38 1075.00,186.85" fill="none" stroke="#004C77" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
-<circle cx="685.00" cy="215.66" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="763.00" cy="181.89" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="841.00" cy="155.43" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="919.00" cy="146.74" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="997.00" cy="159.38" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1075.00" cy="186.85" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
-<polyline points="685.00,285.00 763.00,168.11 841.00,141.78 919.00,126.87 997.00,142.28 1075.00,163.62" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="685.00" cy="285.00" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="763.00" cy="168.11" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="841.00" cy="141.78" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="919.00" cy="126.87" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="997.00" cy="142.28" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1075.00" cy="163.62" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<polyline points="685.00,258.08 763.00,182.14 841.00,149.80 919.00,139.13 997.00,154.25 1075.00,167.95" fill="none" stroke="#9A3412" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
-<circle cx="685.00" cy="258.08" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="763.00" cy="182.14" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="841.00" cy="149.80" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="919.00" cy="139.13" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="997.00" cy="154.25" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1075.00" cy="167.95" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="685.00" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#1F2937" text-anchor="middle">4–8</text>
-<text x="763.00" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#1F2937" text-anchor="middle">9–20</text>
-<text x="841.00" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#1F2937" text-anchor="middle">21–100</text>
-<text x="919.00" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#1F2937" text-anchor="middle">101–250</text>
-<text x="997.00" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#1F2937" text-anchor="middle">251–500</text>
-<text x="1075.00" y="321.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="bold" fill="#1F2937" text-anchor="middle">501–2000</text>
-<text x="880.00" y="337.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#004C77" text-anchor="middle">d=21–100 &gt; d=501–2000 (CMH-Q MWU: HG002 p=4.05e-5, UHRR p=5.62e-4)</text>
-<line x1="660.00" y1="108.00" x2="676.00" y2="108.00" stroke="#0072B2" stroke-width="2.2"/>
-<text x="680.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 Raw</text>
-<line x1="756.00" y1="108.00" x2="772.00" y2="108.00" stroke="#004C77" stroke-width="2.2" stroke-dasharray="5,3"/>
-<text x="776.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 CMH-Q</text>
-<line x1="852.00" y1="108.00" x2="868.00" y2="108.00" stroke="#D55E00" stroke-width="2.2"/>
-<text x="872.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR Raw</text>
-<line x1="948.00" y1="108.00" x2="964.00" y2="108.00" stroke="#9A3412" stroke-width="2.2" stroke-dasharray="5,3"/>
-<text x="968.00" y="111.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.3" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR CMH-Q</text>
-<text x="24.00" y="382.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">C</text>
-<text x="44.00" y="382.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1F2937" text-anchor="start">Forensic Single-Locus Survival Under MAPQ ≥ 60, Single Dominant Splice Isoform, and CMH Read-Q Stratification</text>
-<text x="405.00" y="412.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="bold" fill="#111827" text-anchor="middle">Clonal HG002 (chr19+chr22)</text>
-<line x1="254.67" y1="428.00" x2="254.67" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="254.67" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">-2 (1/4×)</text>
-<line x1="309.33" y1="428.00" x2="309.33" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="309.33" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">-1 (1/2×)</text>
-<line x1="364.00" y1="428.00" x2="364.00" y2="736.00" stroke="#6B7280" stroke-width="1.3" stroke-dasharray="4,3"/>
-<text x="364.00" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+0 (1×)</text>
-<line x1="418.67" y1="428.00" x2="418.67" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="418.67" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+1 (2×)</text>
-<line x1="473.33" y1="428.00" x2="473.33" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="473.33" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+2 (4×)</text>
-<line x1="528.00" y1="428.00" x2="528.00" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="528.00" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+3 (8×)</text>
-<line x1="582.67" y1="428.00" x2="582.67" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="582.67" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+4 (16×)</text>
-<line x1="200.00" y1="736.00" x2="610.00" y2="736.00" stroke="#1F2937" stroke-width="1.1"/>
-<rect x="200.00" y="428.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<text x="190.00" y="454.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">IER2 (d=6, 0-intron)</text>
-<line x1="247.99" y1="450.00" x2="264.42" y2="450.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="247.99" cy="444.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="247.99" cy="450.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="264.42" cy="456.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="272.42" y="454.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.28 (n=240)</text>
-<text x="190.00" y="498.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">PHF5A (d=4, 3-intron)</text>
-<line x1="300.76" y1="494.00" x2="325.63" y2="494.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="300.76" cy="488.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="316.79" cy="494.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="325.63" cy="500.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="333.63" y="498.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.61 (n=104)</text>
-<rect x="200.00" y="516.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<text x="190.00" y="542.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">CALR (d=8, 8-intron)</text>
-<line x1="327.94" y1="538.00" x2="349.50" y2="538.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="349.50" cy="532.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="344.88" cy="538.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="327.94" cy="544.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="357.50" y="542.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.63 (n=755)</text>
-<text x="190.00" y="586.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">TOMM22 (d=98, 3-intron)</text>
-<line x1="445.05" y1="582.00" x2="448.98" y2="582.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="445.05" cy="576.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="448.98" cy="582.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="448.63" cy="588.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="456.98" y="586.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=2.92 (n=246)</text>
-<rect x="200.00" y="604.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<text x="190.00" y="630.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">APOBEC3C (d=26, 3-intron)</text>
-<line x1="483.51" y1="626.00" x2="500.50" y2="626.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="483.51" cy="620.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="500.50" cy="626.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="497.66" cy="632.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="508.50" y="630.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=5.45 (n=209)</text>
-<text x="190.00" y="674.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">APOBEC3C (d=66, 3-intron)</text>
-<line x1="492.14" y1="670.00" x2="496.86" y2="670.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="492.14" cy="664.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="496.86" cy="670.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="492.24" cy="676.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="504.86" y="674.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=5.08 (n=210)</text>
-<rect x="200.00" y="692.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<text x="190.00" y="718.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="end">APOBEC3C (d=92, 3-intron)</text>
-<line x1="470.24" y1="714.00" x2="483.62" y2="714.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="470.24" cy="708.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="483.62" cy="714.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="477.14" cy="720.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="491.62" y="718.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=4.20 (n=209)</text>
-<text x="895.00" y="412.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.8" font-weight="bold" fill="#111827" text-anchor="middle">10-Cell-Line Pool UHRR (chr19+chr22)</text>
-<line x1="744.67" y1="428.00" x2="744.67" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="744.67" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">-2 (1/4×)</text>
-<line x1="799.33" y1="428.00" x2="799.33" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="799.33" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">-1 (1/2×)</text>
-<line x1="854.00" y1="428.00" x2="854.00" y2="736.00" stroke="#6B7280" stroke-width="1.3" stroke-dasharray="4,3"/>
-<text x="854.00" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+0 (1×)</text>
-<line x1="908.67" y1="428.00" x2="908.67" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="908.67" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+1 (2×)</text>
-<line x1="963.33" y1="428.00" x2="963.33" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="963.33" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+2 (4×)</text>
-<line x1="1018.00" y1="428.00" x2="1018.00" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="1018.00" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+3 (8×)</text>
-<line x1="1072.67" y1="428.00" x2="1072.67" y2="736.00" stroke="#E5E7EB" stroke-width="0.9"/>
-<text x="1072.67" y="751.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.4" font-weight="normal" fill="#6B7280" text-anchor="middle">+4 (16×)</text>
-<line x1="690.00" y1="736.00" x2="1100.00" y2="736.00" stroke="#1F2937" stroke-width="1.1"/>
-<rect x="690.00" y="428.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<line x1="730.46" y1="450.00" x2="746.44" y2="450.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="730.46" cy="444.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="731.74" cy="450.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="746.44" cy="456.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="754.44" y="454.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.26 (n=423)</text>
-<line x1="762.74" y1="494.00" x2="770.11" y2="494.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="768.52" cy="488.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="762.74" cy="494.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="770.11" cy="500.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="778.11" y="498.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.35 (n=165)</text>
-<rect x="690.00" y="516.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<line x1="802.29" y1="538.00" x2="814.93" y2="538.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="814.93" cy="532.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="807.62" cy="538.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="802.29" cy="544.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="822.93" y="542.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.52 (n=2180)</text>
-<line x1="929.58" y1="582.00" x2="944.82" y2="582.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="944.82" cy="576.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="934.97" cy="582.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="929.58" cy="588.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="952.82" y="586.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=2.61 (n=336)</text>
-<rect x="690.00" y="604.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<line x1="1015.66" y1="626.00" x2="1033.36" y2="626.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="1017.42" cy="620.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1033.36" cy="626.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1015.66" cy="632.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="1007.66" y="630.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=7.77 (n=69)</text>
-<line x1="978.04" y1="670.00" x2="1053.97" y2="670.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="1053.97" cy="664.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="998.19" cy="670.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="978.04" cy="676.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="970.04" y="674.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=4.82 (n=69)</text>
-<rect x="690.00" y="692.00" width="410.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
-<line x1="990.72" y1="714.00" x2="1068.64" y2="714.00" stroke="#9CA3AF" stroke-width="1.6"/>
-<circle cx="1068.64" cy="708.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="1050.16" cy="714.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<circle cx="990.72" cy="720.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="982.72" y="718.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=5.66 (n=70)</text>
-<circle cx="200.00" cy="757.00" r="4.50" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="210.00" y="760.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="start">All MAPQ≥10</text>
-<circle cx="302.00" cy="757.00" r="4.50" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="312.00" y="760.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="start">Pure Dominant Isoform (MAPQ≥60)</text>
-<circle cx="524.00" cy="757.00" r="4.50" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="534.00" y="760.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="start">Pure Dominant Isoform + CMH-Q</text>
-<text x="24.00" y="774.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.1" font-weight="normal" fill="#6B7280" text-anchor="start">Note: On single-exon IER2 (d=6), HG002 p11_ont=43.8% (UHRR 51.5%) falls below HeLa/HEK293T GLORI reference Fréchet expectation (61.9%) while exceeding within-sample ONT LB (41.7%/50.1%).</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="792" viewBox="0 0 1140 792">
+<rect x="0" y="0" width="1140" height="792" fill="#FFFFFF"/>
+<text x="22.00" y="26.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">A</text>
+<text x="42.00" y="26.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.0" font-weight="bold" fill="#1F2937" text-anchor="start">Single-Nucleotide Profile (d = 4–12 nt): Sharp d = 4 Constriction Exclusion</text>
+<line x1="76.00" y1="240.45" x2="544.00" y2="240.45" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="69.00" y="243.95" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">-1.0</text>
+<line x1="76.00" y1="192.06" x2="544.00" y2="192.06" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="69.00" y="195.56" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">-0.5</text>
+<line x1="76.00" y1="143.68" x2="544.00" y2="143.68" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="69.00" y="147.18" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.0</text>
+<line x1="76.00" y1="95.29" x2="544.00" y2="95.29" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="69.00" y="98.79" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.5</text>
+<line x1="76.00" y1="74.00" x2="76.00" y2="284.00" stroke="#1F2937" stroke-width="1.2"/>
+<line x1="76.00" y1="284.00" x2="544.00" y2="284.00" stroke="#1F2937" stroke-width="1.2"/>
+<text x="32.00" y="179.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.0" font-weight="bold" fill="#1F2937" text-anchor="middle" transform="rotate(-90 32.00 179.00)">Median log2(OR)</text>
+<rect x="78.00" y="74.00" width="252.00" height="210.00" rx="0" fill="#FEF2F2" stroke="none" stroke-width="1" fill-opacity="0.65"/>
+<text x="86.00" y="90.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#991B1B" text-anchor="start">Pore window (d = 4–8 nt)</text>
+<polyline points="102.00,262.49 154.00,144.03 206.00,137.73 258.00,143.68 310.00,95.21 362.00,114.24 414.00,127.55 466.00,127.36 518.00,165.46" fill="none" stroke="#0072B2" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="102.00" cy="262.49" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="154.00" cy="144.03" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="206.00" cy="137.73" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="258.00" cy="143.68" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="310.00" cy="95.21" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="362.00" cy="114.24" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="414.00" cy="127.55" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="466.00" cy="127.36" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="518.00" cy="165.46" r="3.60" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="102.00,234.12 154.00,128.46 206.00,125.93 258.00,118.23 310.00,102.72 362.00,112.28 414.00,128.67 466.00,119.41 518.00,145.60" fill="none" stroke="#004C77" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
+<circle cx="102.00" cy="234.12" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="154.00" cy="128.46" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="206.00" cy="125.93" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="258.00" cy="118.23" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="310.00" cy="102.72" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="362.00" cy="112.28" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="414.00" cy="128.67" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="466.00" cy="119.41" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="518.00" cy="145.60" r="3.60" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="102.00,185.92 154.00,143.68 206.00,109.82 258.00,162.88 310.00,144.23 362.00,112.05 414.00,112.64 466.00,115.11 518.00,142.43" fill="none" stroke="#D55E00" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="102.00" cy="185.92" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="154.00" cy="143.68" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="206.00" cy="109.82" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="258.00" cy="162.88" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="310.00" cy="144.23" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="362.00" cy="112.05" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="414.00" cy="112.64" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="466.00" cy="115.11" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="518.00" cy="142.43" r="3.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="102.00,168.67 154.00,152.02 206.00,114.77 258.00,125.11 310.00,138.89 362.00,107.33 414.00,141.18 466.00,124.95 518.00,132.69" fill="none" stroke="#9A3412" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3"/>
+<circle cx="102.00" cy="168.67" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="154.00" cy="152.02" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="206.00" cy="114.77" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="258.00" cy="125.11" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="310.00" cy="138.89" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="362.00" cy="107.33" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="414.00" cy="141.18" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="466.00" cy="124.95" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="518.00" cy="132.69" r="3.60" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="102.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="bold" fill="#1F2937" text-anchor="middle">4</text>
+<text x="154.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">5</text>
+<text x="206.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">6</text>
+<text x="258.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">7</text>
+<text x="310.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">8</text>
+<text x="362.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">9</text>
+<text x="414.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">10</text>
+<text x="466.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">11</text>
+<text x="518.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.3" font-weight="normal" fill="#1F2937" text-anchor="middle">12</text>
+<text x="310.00" y="316.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#374151" text-anchor="middle">Inter-site Distance d (nt) — HG002 d=4: 89.7% OR &lt; 1 (n=29)</text>
+<line x1="76.00" y1="56.00" x2="92.00" y2="56.00" stroke="#0072B2" stroke-width="2.2"/>
+<text x="96.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 Raw</text>
+<line x1="184.00" y1="56.00" x2="200.00" y2="56.00" stroke="#004C77" stroke-width="2.2" stroke-dasharray="4,3"/>
+<text x="204.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 CMH-Q</text>
+<line x1="292.00" y1="56.00" x2="308.00" y2="56.00" stroke="#D55E00" stroke-width="2.2"/>
+<text x="312.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR Raw</text>
+<line x1="400.00" y1="56.00" x2="416.00" y2="56.00" stroke="#9A3412" stroke-width="2.2" stroke-dasharray="4,3"/>
+<text x="420.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR CMH-Q</text>
+<text x="590.00" y="26.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">B</text>
+<text x="610.00" y="26.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.0" font-weight="bold" fill="#1F2937" text-anchor="start">Distance Decay to d = 2,000 nt: Transcript Baseline vs Exon-Scale Excess</text>
+<line x1="646.00" y1="263.00" x2="1114.00" y2="263.00" stroke="#9CA3AF" stroke-width="1.1"/>
+<text x="639.00" y="266.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.0</text>
+<line x1="646.00" y1="221.00" x2="1114.00" y2="221.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="639.00" y="224.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.1</text>
+<line x1="646.00" y1="179.00" x2="1114.00" y2="179.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="639.00" y="182.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.2</text>
+<line x1="646.00" y1="137.00" x2="1114.00" y2="137.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="639.00" y="140.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.3</text>
+<line x1="646.00" y1="95.00" x2="1114.00" y2="95.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="639.00" y="98.50" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" fill="#6B7280" text-anchor="end">+0.4</text>
+<line x1="646.00" y1="74.00" x2="646.00" y2="284.00" stroke="#1F2937" stroke-width="1.2"/>
+<line x1="646.00" y1="284.00" x2="1114.00" y2="284.00" stroke="#1F2937" stroke-width="1.2"/>
+<text x="602.00" y="179.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.0" font-weight="bold" fill="#1F2937" text-anchor="middle" transform="rotate(-90 602.00 179.00)">Median log2(OR)</text>
+<line x1="646.00" y1="164.85" x2="1114.00" y2="164.85" stroke="#0072B2" stroke-width="1.2" stroke-dasharray="3,3" stroke-opacity="0.75"/>
+<polyline points="685.00,263.00 763.00,177.19 841.00,136.58 919.00,110.71 997.00,128.10 1075.00,170.26" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="685.00" cy="263.00" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="763.00" cy="177.19" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="841.00" cy="136.58" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="919.00" cy="110.71" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="997.00" cy="128.10" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1075.00" cy="170.26" r="3.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="685.00,193.66 763.00,159.89 841.00,133.43 919.00,124.74 997.00,137.38 1075.00,164.85" fill="none" stroke="#004C77" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<circle cx="685.00" cy="193.66" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="763.00" cy="159.89" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="841.00" cy="133.43" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="919.00" cy="124.74" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="997.00" cy="137.38" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1075.00" cy="164.85" r="3.80" fill="#004C77" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="685.00,263.00 763.00,146.11 841.00,119.78 919.00,104.87 997.00,120.28 1075.00,141.62" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="685.00" cy="263.00" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="763.00" cy="146.11" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="841.00" cy="119.78" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="919.00" cy="104.87" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="997.00" cy="120.28" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1075.00" cy="141.62" r="3.80" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="685.00,236.08 763.00,160.14 841.00,127.80 919.00,117.13 997.00,132.25 1075.00,145.95" fill="none" stroke="#9A3412" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<circle cx="685.00" cy="236.08" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="763.00" cy="160.14" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="841.00" cy="127.80" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="919.00" cy="117.13" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="997.00" cy="132.25" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1075.00" cy="145.95" r="3.80" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1102.00" y="220.80" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#004C77" text-anchor="end">Clonal HG002 far floor (+0.234)</text>
+<line x1="997.00" y1="210.80" x2="997.00" y2="168.85" stroke="#004C77" stroke-width="1.3"/>
+<polygon points="997.00,168.85 1000.75,174.76 993.25,174.76" fill="#004C77"/>
+<text x="685.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.9" font-weight="bold" fill="#1F2937" text-anchor="middle">4–8</text>
+<text x="763.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.9" font-weight="normal" fill="#1F2937" text-anchor="middle">9–20</text>
+<text x="841.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.9" font-weight="bold" fill="#1F2937" text-anchor="middle">21–100</text>
+<text x="919.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.9" font-weight="normal" fill="#1F2937" text-anchor="middle">101–250</text>
+<text x="997.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.9" font-weight="normal" fill="#1F2937" text-anchor="middle">251–500</text>
+<text x="1075.00" y="299.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.9" font-weight="bold" fill="#1F2937" text-anchor="middle">501–2000</text>
+<text x="880.00" y="316.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="bold" fill="#004C77" text-anchor="middle">d=21–100 &gt; d=501–2000 (CMH-Q MWU: HG002 p=4.05e-5, UHRR p=5.62e-4)</text>
+<line x1="646.00" y1="56.00" x2="662.00" y2="56.00" stroke="#0072B2" stroke-width="2.2"/>
+<text x="666.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 Raw</text>
+<line x1="754.00" y1="56.00" x2="770.00" y2="56.00" stroke="#004C77" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="774.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">HG002 CMH-Q</text>
+<line x1="862.00" y1="56.00" x2="878.00" y2="56.00" stroke="#D55E00" stroke-width="2.2"/>
+<text x="882.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR Raw</text>
+<line x1="970.00" y1="56.00" x2="986.00" y2="56.00" stroke="#9A3412" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="990.00" y="59.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.6" font-weight="normal" fill="#1F2937" text-anchor="start">UHRR CMH-Q</text>
+<text x="22.00" y="356.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="start">C</text>
+<text x="42.00" y="356.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.0" font-weight="bold" fill="#1F2937" text-anchor="start">Forensic Single-Locus Survival Under MAPQ ≥ 60, Pure Dominant Splice Isoform, and CMH-Q</text>
+<circle cx="200.00" cy="376.50" r="4.50" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="210.00" y="380.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="start">All MAPQ ≥ 10</text>
+<circle cx="316.00" cy="376.50" r="4.50" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="326.00" y="380.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="start">Pure Dominant Isoform (MAPQ ≥ 60)</text>
+<circle cx="552.00" cy="376.50" r="4.50" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="562.00" y="380.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="start">Pure Dominant Isoform + CMH-Q</text>
+<text x="407.50" y="402.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111827" text-anchor="middle">Clonal HG002 (chr19+chr22)</text>
+<line x1="241.50" y1="414.00" x2="241.50" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="241.50" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">-3 (1/8×)</text>
+<line x1="293.38" y1="414.00" x2="293.38" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="293.38" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">-2 (1/4×)</text>
+<line x1="345.25" y1="414.00" x2="345.25" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="345.25" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">-1 (1/2×)</text>
+<line x1="397.12" y1="414.00" x2="397.12" y2="722.00" stroke="#6B7280" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="397.12" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+0 (1×)</text>
+<line x1="449.00" y1="414.00" x2="449.00" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="449.00" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+1 (2×)</text>
+<line x1="500.88" y1="414.00" x2="500.88" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="500.88" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+2 (4×)</text>
+<line x1="552.75" y1="414.00" x2="552.75" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="552.75" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+3 (8×)</text>
+<line x1="604.62" y1="414.00" x2="604.62" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="604.62" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+4 (16×)</text>
+<line x1="200.00" y1="722.00" x2="615.00" y2="722.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="407.50" y="755.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#374151" text-anchor="middle">log2(OR)  (Odds Ratio)</text>
+<rect x="200.00" y="414.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<text x="190.00" y="440.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">IER2 (d=6, 0-intron)</text>
+<line x1="287.04" y1="436.00" x2="302.63" y2="436.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="287.04" cy="430.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="287.04" cy="436.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="302.63" cy="442.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="309.63" y="440.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.283 (n=240)</text>
+<text x="190.00" y="484.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">PHF5A (d=4, 3-intron)</text>
+<line x1="337.11" y1="480.00" x2="360.72" y2="480.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="337.11" cy="474.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="352.33" cy="480.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="360.72" cy="486.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="329.11" y="484.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=0.615 (n=104)</text>
+<rect x="200.00" y="502.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<text x="190.00" y="528.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">CALR (d=8, 8-intron)</text>
+<line x1="362.90" y1="524.00" x2="383.37" y2="524.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="383.37" cy="518.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="378.98" cy="524.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="362.90" cy="530.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="354.90" y="528.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=0.633 (n=755)</text>
+<text x="190.00" y="572.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">TOMM22 (d=98, 3-intron)</text>
+<line x1="474.03" y1="568.00" x2="477.77" y2="568.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="474.03" cy="562.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="477.77" cy="568.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="477.44" cy="574.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="484.77" y="572.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=2.925 (n=246)</text>
+<rect x="200.00" y="590.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<text x="190.00" y="616.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">APOBEC3C (d=26, 3-intron)</text>
+<line x1="510.53" y1="612.00" x2="526.66" y2="612.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="510.53" cy="606.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="526.66" cy="612.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="523.96" cy="618.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.53" y="616.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=5.445 (n=209)</text>
+<text x="190.00" y="660.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">APOBEC3C (d=66, 3-intron)</text>
+<line x1="518.72" y1="656.00" x2="523.20" y2="656.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="518.72" cy="650.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="523.20" cy="656.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="518.81" cy="662.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="510.72" y="660.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=5.083 (n=210)</text>
+<rect x="200.00" y="678.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<text x="190.00" y="704.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.2" font-weight="bold" fill="#1F2937" text-anchor="end">APOBEC3C (d=92, 3-intron)</text>
+<line x1="497.94" y1="700.00" x2="510.63" y2="700.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="497.94" cy="694.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="510.63" cy="700.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="504.49" cy="706.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="517.63" y="704.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=4.198 (n=209)</text>
+<text x="897.50" y="402.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111827" text-anchor="middle">10-Cell-Line Pool UHRR (chr19+chr22)</text>
+<line x1="731.50" y1="414.00" x2="731.50" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="731.50" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">-3 (1/8×)</text>
+<line x1="783.38" y1="414.00" x2="783.38" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="783.38" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">-2 (1/4×)</text>
+<line x1="835.25" y1="414.00" x2="835.25" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="835.25" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">-1 (1/2×)</text>
+<line x1="887.12" y1="414.00" x2="887.12" y2="722.00" stroke="#6B7280" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="887.12" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+0 (1×)</text>
+<line x1="939.00" y1="414.00" x2="939.00" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="939.00" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+1 (2×)</text>
+<line x1="990.88" y1="414.00" x2="990.88" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="990.88" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+2 (4×)</text>
+<line x1="1042.75" y1="414.00" x2="1042.75" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="1042.75" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+3 (8×)</text>
+<line x1="1094.62" y1="414.00" x2="1094.62" y2="722.00" stroke="#E5E7EB" stroke-width="0.9"/>
+<text x="1094.62" y="738.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.0" font-weight="normal" fill="#6B7280" text-anchor="middle">+4 (16×)</text>
+<line x1="690.00" y1="722.00" x2="1105.00" y2="722.00" stroke="#1F2937" stroke-width="1.1"/>
+<text x="897.50" y="755.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="bold" fill="#374151" text-anchor="middle">log2(OR)  (Odds Ratio)</text>
+<rect x="690.00" y="414.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<line x1="769.90" y1="436.00" x2="785.06" y2="436.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="769.90" cy="430.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="771.11" cy="436.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="785.06" cy="442.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="792.06" y="440.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.3" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=0.256 (n=423)</text>
+<line x1="800.53" y1="480.00" x2="807.52" y2="480.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="806.01" cy="474.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="800.53" cy="480.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="807.52" cy="486.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="792.53" y="484.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=0.345 (n=165)</text>
+<rect x="690.00" y="502.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<line x1="838.06" y1="524.00" x2="850.05" y2="524.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="850.05" cy="518.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="843.11" cy="524.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="838.06" cy="530.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="830.06" y="528.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=0.519 (n=2180)</text>
+<line x1="958.84" y1="568.00" x2="973.31" y2="568.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="973.31" cy="562.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="963.96" cy="568.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="958.84" cy="574.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="980.31" y="572.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="start">CMH=2.607 (n=336)</text>
+<rect x="690.00" y="590.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<line x1="1040.53" y1="612.00" x2="1057.32" y2="612.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="1042.20" cy="606.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1057.32" cy="612.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1040.53" cy="618.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1032.53" y="616.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=7.766 (n=69)</text>
+<line x1="1004.83" y1="656.00" x2="1076.88" y2="656.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="1076.88" cy="650.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1023.95" cy="656.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1004.83" cy="662.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="996.83" y="660.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=4.820 (n=69)</text>
+<rect x="690.00" y="678.00" width="415.00" height="44.00" rx="0" fill="#F9FAFB" stroke="none" stroke-width="1"/>
+<line x1="1016.86" y1="700.00" x2="1090.81" y2="700.00" stroke="#9CA3AF" stroke-width="1.6"/>
+<circle cx="1090.81" cy="694.00" r="4.30" fill="#7F8C8D" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1073.26" cy="700.00" r="4.80" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="1016.86" cy="706.00" r="4.60" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1008.86" y="704.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="7.8" font-weight="bold" fill="#1F2937" text-anchor="end">CMH=5.660 (n=70)</text>
+<text x="22.00" y="780.00" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.2" font-weight="normal" fill="#6B7280" text-anchor="start">Note: On single-exon IER2 (d=6), HG002 p11 (ONT) = 43.8% (UHRR 51.5%) falls below HeLa/HEK293T GLORI reference Fréchet expectation (61.9%) while exceeding within-sample ONT LB (41.7%/50.1%).</text>
 </svg>

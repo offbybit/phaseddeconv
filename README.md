@@ -3,6 +3,7 @@
 **Zero-IVT post-Dorado statistical calibration, read-level crosstalk deconvolution, and single-molecule *cis* co-modification engine for ONT `SQK-RNA004` direct RNA sequencing.**
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181921.svg)](https://doi.org/10.5281/zenodo.25181921)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 `PhasedDeconv` is a pure-Python (`numpy`-only) drop-in post-processor for coordinate-sorted ONT Dorado BAMs carrying `MM`/`ML` modification probability tags across all 8 RNA004 modification channels (`m6A`, `Inosine`, `2'-O-MeA`, `m5C`, `2'-O-MeC`, `2'-O-MeG`, `pseU`, `2'-O-MeU`). Without requiring matched in-vitro transcribed (IVT) negative controls, `PhasedDeconv` turns raw Dorado modification pileups into FDR-controlled site calls, unbiased stoichiometry estimates, out-of-distribution (OOD) modification warnings, and single-molecule *cis* co-modification maps.
@@ -11,14 +12,14 @@
 
 ## Dual-Module Orthogonal Architecture
 
-Dorado `SQK-RNA004` modification calls suffer from two distinct error regimes: (1) heavy-tailed unimodal sequence-context drift (even on completely unmodified RNA) and (2) k-mer pore-window crosstalk between adjacent modifications (`|d| <= 4 nt`, such as `DRACH+1` `m6A -> m5C` bleed in `@v1` models or densely clustered rRNA modifications). `PhasedDeconv` addresses both through a mathematically coupled **Berger Intersection–Union Test (IUT)** with **exact 1-stage discrete Benjamini–Hochberg step-down (`DBH-SD`) FDR control** (Döhler, Durand & Roquain, 2018):
+Dorado `SQK-RNA004` modification calls suffer from two distinct error regimes: (1) heavy-tailed unimodal sequence-context drift (even on completely unmodified RNA) and (2) k-mer pore-window crosstalk between adjacent modifications (`|d| <= 2 nt` 5-mer window, such as `DRACH+1` `m6A -> m5C` bleed in `@v1` models or densely clustered rRNA modifications). `PhasedDeconv` addresses both through a mathematically coupled **Berger Intersection–Union Test (IUT)** with **exact 1-stage discrete Benjamini–Hochberg step-down (`DBH-SD`) FDR control** (Döhler, Durand & Roquain, 2018):
 
 1. **Module 1 — Zero-IVT Bimodal Tail-Sharpness & Overdispersed Null Calibration (`--prior-free` or `--priors`)**:
    - Exploits the biophysical separation between true binary single-molecule modifications (sharp bimodal `ML >= 0.98` peak relative to the `0.50–0.98` shoulder) and unimodal k-mer drift / unmodeled OOD modifications.
    - Fits a non-truncated two-component Beta-Binomial EM null (`mu0`, `rho0`) directly per chromosome/channel using weighted Kleinman (1973) moment updates (`rho_max = 0.20` on whole chromosomes; clean-subset `rho_max = 0.04` on short dense contigs `< 250` sites).
    - Evaluates exact discrete Beta-Binomial upper-tail p-values and exact 2-df boundary-mixture `chi_bar^2` (`0.25*I(0) + 0.50*chi1^2 + 0.25*chi2^2`) likelihood-ratio tests for unimodal vs. bimodal tail sharpness.
 2. **Module 2 — Read-Level Crosstalk Phasing & Single-Molecule *Cis* Co-Modification Engine**:
-   - Conditions target-site evidence on strictly neighbor-only high-confidence sharp neighbors (`|d| <= 4 nt`, neighbor `q >= 0.25` & `p_shape <= 0.05`) to eliminate reverse-bleed collider bias while testing whether excess target modification survives on reads where neighbors are unmodified (`n0` stratum) or exceeds the physical crosstalk envelope (`b_max_n0_zero = 0.50`) when `n0 = 0` in dense rRNA clusters.
+   - Conditions target-site evidence on strictly neighbor-only high-confidence sharp neighbors (`|d| <= 2 nt`, neighbor `c_nb >= 15`, `r_nb_80 >= 0.10`, `q_nb >= 0.25`, `p_shape_nb <= 0.05`) to eliminate reverse-bleed collider bias while testing whether excess target modification survives on reads where neighbors are unmodified (`n0` stratum) or exceeds the physical crosstalk envelope (`b_max_n0_zero = 0.50`) when `n0 = 0` in dense rRNA clusters.
    - Outputs exact two-sided Fisher exact tests + BH-FDR (`q_fisher`) on shared single molecules for *cis* modification pairs (`--cis-out`), plus CIGAR alignment-error flags (`ood_warning`) for unmodeled bulky modifications (e.g., `16S m1A947`).
 
 ---
@@ -127,8 +128,8 @@ Columns `1–10` follow the standard `modkit` bedMethyl specification; columns `
 | 15–17 | `p_phased`, `p_shape`, `p_iut` | Module-2 phased p-value, Module-1 sharpness p-value, and Berger IUT `max(p_phased, p_shape)` |
 | 18 | `q_iut_dbh` | Exact 1-stage DDR (2018) `DBH-SD` FDR q-value |
 | 19 | `rank_score` | Continuous ranking score for AUPRC/ROC curves |
-| 20 | `has_active_nb` | `1` if a sharp neighbor exists within `|d| <= 4 nt` (strictly neighbor-only criterion) |
-| 21–22 | `cigar_err`, `ood_warning` | Local mismatch+indel rate and OOD warning flag (`1` if `cigar_err >= 0.45`) |
+| 20 | `has_active_nb` | `1` if a sharp neighbor exists within `|d| <= 2 nt` (strictly neighbor-only criterion) |
+| 21–22 | `cigar_err`, `ood_warning` | Local mismatch+deletion rate `(mm+del)/(cov+del)` and OOD warning flag (`1` if `cigar_err >= 0.45`) |
 | 23 | `called` | Binary call indicator (`1` = passes `q_iut_dbh <= fdr` and `min_stoich`) |
 
 ---

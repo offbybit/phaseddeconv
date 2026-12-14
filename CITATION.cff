@@ -2,12 +2,18 @@ cff-version: 1.2.0
 title: "PhasedDeconv: Prior-Free Statistical Calibration, Read-Level Crosstalk Deconvolution, and Biophysical Cis-Coupling Auditing for Nanopore Direct RNA Sequencing (SQK-RNA004)"
 message: "If you use PhasedDeconv in your research, please cite this software and the accompanying preprint."
 type: software
-version: "1.0.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.25181921"
+repository-code: "https://github.com/offbybit/phaseddeconv"
+url: "https://github.com/offbybit/phaseddeconv"
 date-released: "2026-12-14"
 license: MIT
 authors:
-  - family-names: "PhasedDeconv Contributors"
-    given-names: ""
+  - family-names: "Liu"
+    given-names: "Jie"
+    email: "lingbulingtu@gmail.com"
+    orcid: "https://orcid.org/0009-0003-1386-8036"
+    affiliation: "Independent Researcher, Shanghai, China"
 keywords:
   - nanopore
   - direct-rna-sequencing
