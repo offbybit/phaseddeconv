@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phaseddeconv"
+version = "1.0.0"
+description = "Zero-IVT multi-modification statistical calibration, read-level crosstalk deconvolution, and single-molecule cis co-modification engine for ONT SQK-RNA004 Dorado BAMs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "PhasedDeconv Contributors"}
+]
+keywords = ["nanopore", "direct-rna", "rna004", "dorado", "epitranscriptomics", "m6A", "m5C", "pseudouridine", "deconvolution"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "numpy>=1.22",
+]
+
+[project.scripts]
+phaseddeconv = "phaseddeconv.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["phaseddeconv*"]
+
+[tool.setuptools.package-data]
+phaseddeconv = ["priors/*.npz"]

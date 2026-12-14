@@ -1,0 +1,98 @@
+{
+  "dataset": "HEK293T_IVT_8chrom_frozen_post_p0",
+  "reads": 8474,
+  "wall_sec_fasta": 5.81,
+  "wall_sec_pileup": 27.6,
+  "peak_rss_mb": 849.7,
+  "totals": {
+    "n_sites": 63100,
+    "modkit_adapt": 3486,
+    "modkit_80": 765,
+    "modkit_98": 94,
+    "shape_only": 4,
+    "phaseddeconv": 4,
+    "pd_fpr": 6.34e-05
+  },
+  "channels": {
+    "m6A": {
+      "n_sites": 8125,
+      "modkit_adapt": 774,
+      "modkit_80": 108,
+      "modkit_90": 14,
+      "modkit_98": 13,
+      "shape_only": 1,
+      "phased_only": 8,
+      "phaseddeconv": 1
+    },
+    "Inosine": {
+      "n_sites": 8125,
+      "modkit_adapt": 110,
+      "modkit_80": 8,
+      "modkit_90": 1,
+      "modkit_98": 0,
+      "shape_only": 0,
+      "phased_only": 0,
+      "phaseddeconv": 0
+    },
+    "2OmeA": {
+      "n_sites": 8125,
+      "modkit_adapt": 22,
+      "modkit_80": 2,
+      "modkit_90": 1,
+      "modkit_98": 0,
+      "shape_only": 0,
+      "phased_only": 0,
+      "phaseddeconv": 0
+    },
+    "m5C": {
+      "n_sites": 8308,
+      "modkit_adapt": 1220,
+      "modkit_80": 321,
+      "modkit_90": 94,
+      "modkit_98": 44,
+      "shape_only": 2,
+      "phased_only": 34,
+      "phaseddeconv": 2
+    },
+    "2OmeC": {
+      "n_sites": 8308,
+      "modkit_adapt": 287,
+      "modkit_80": 27,
+      "modkit_90": 8,
+      "modkit_98": 3,
+      "shape_only": 0,
+      "phased_only": 1,
+      "phaseddeconv": 0
+    },
+    "2OmeG": {
+      "n_sites": 8703,
+      "modkit_adapt": 446,
+      "modkit_80": 211,
+      "modkit_90": 38,
+      "modkit_98": 25,
+      "shape_only": 0,
+      "phased_only": 14,
+      "phaseddeconv": 0
+    },
+    "pseU": {
+      "n_sites": 6703,
+      "modkit_adapt": 397,
+      "modkit_80": 66,
+      "modkit_90": 13,
+      "modkit_98": 2,
+      "shape_only": 1,
+      "phased_only": 1,
+      "phaseddeconv": 1
+    },
+    "2OmeU": {
+      "n_sites": 6703,
+      "modkit_adapt": 230,
+      "modkit_80": 22,
+      "modkit_90": 5,
+      "modkit_98": 7,
+      "shape_only": 0,
+      "phased_only": 2,
+      "phaseddeconv": 0
+    }
+  }
+}

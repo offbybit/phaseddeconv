@@ -1,0 +1,530 @@
+{
+  "cyto_18s_28s_syn": {
+    "mode": "SYNTHETIC-PRIORS",
+    "reads": 590,
+    "universe": 12699,
+    "covered_truth": 232,
+    "methods": {
+      "modkit adapt (r>=10%)": {
+        "calls": 1022,
+        "tp": 199,
+        "fp": 823,
+        "bleed_fp": 287,
+        "ood_fp": 14,
+        "prec": 0.1947,
+        "rec": 0.8578,
+        "f1": 0.3174,
+        "auroc": 0.9364,
+        "auprc": 0.6676,
+        "best_f1": 0.686
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 402,
+        "tp": 188,
+        "fp": 214,
+        "bleed_fp": 91,
+        "ood_fp": 7,
+        "prec": 0.4677,
+        "rec": 0.8103,
+        "f1": 0.5931,
+        "auroc": 0.9333,
+        "auprc": 0.7488,
+        "best_f1": 0.7413
+      },
+      "modkit@0.90 (r>=10%)": {
+        "calls": 246,
+        "tp": 174,
+        "fp": 72,
+        "bleed_fp": 30,
+        "ood_fp": 7,
+        "prec": 0.7073,
+        "rec": 0.75,
+        "f1": 0.728,
+        "auroc": 0.9263,
+        "auprc": 0.7636,
+        "best_f1": 0.7647
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 193,
+        "tp": 167,
+        "fp": 26,
+        "bleed_fp": 7,
+        "ood_fp": 5,
+        "prec": 0.8653,
+        "rec": 0.7198,
+        "f1": 0.7859,
+        "auroc": 0.8986,
+        "auprc": 0.7524,
+        "best_f1": 0.8
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 163,
+        "tp": 151,
+        "fp": 12,
+        "bleed_fp": 4,
+        "ood_fp": 4,
+        "prec": 0.9264,
+        "rec": 0.6509,
+        "f1": 0.7646,
+        "auroc": 0.8881,
+        "auprc": 0.733,
+        "best_f1": 0.785
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 189,
+        "tp": 166,
+        "fp": 23,
+        "bleed_fp": 5,
+        "ood_fp": 5,
+        "prec": 0.8783,
+        "rec": 0.7155,
+        "f1": 0.7886,
+        "auroc": 0.898,
+        "auprc": 0.7586,
+        "best_f1": 0.801
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 161,
+        "tp": 150,
+        "fp": 11,
+        "bleed_fp": 3,
+        "ood_fp": 4,
+        "prec": 0.9317,
+        "rec": 0.6466,
+        "f1": 0.7634,
+        "auroc": 0.8911,
+        "auprc": 0.7376,
+        "best_f1": 0.7906
+      }
+    }
+  },
+  "cyto_18s_28s_pf": {
+    "mode": "PRIOR-FREE",
+    "reads": 590,
+    "universe": 12699,
+    "covered_truth": 232,
+    "methods": {
+      "modkit adapt (r>=10%)": {
+        "calls": 1022,
+        "tp": 199,
+        "fp": 823,
+        "bleed_fp": 287,
+        "ood_fp": 14,
+        "prec": 0.1947,
+        "rec": 0.8578,
+        "f1": 0.3174,
+        "auroc": 0.9364,
+        "auprc": 0.6676,
+        "best_f1": 0.686
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 402,
+        "tp": 188,
+        "fp": 214,
+        "bleed_fp": 91,
+        "ood_fp": 7,
+        "prec": 0.4677,
+        "rec": 0.8103,
+        "f1": 0.5931,
+        "auroc": 0.9333,
+        "auprc": 0.7488,
+        "best_f1": 0.7413
+      },
+      "modkit@0.90 (r>=10%)": {
+        "calls": 246,
+        "tp": 174,
+        "fp": 72,
+        "bleed_fp": 30,
+        "ood_fp": 7,
+        "prec": 0.7073,
+        "rec": 0.75,
+        "f1": 0.728,
+        "auroc": 0.9263,
+        "auprc": 0.7636,
+        "best_f1": 0.7647
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 193,
+        "tp": 167,
+        "fp": 26,
+        "bleed_fp": 7,
+        "ood_fp": 5,
+        "prec": 0.8653,
+        "rec": 0.7198,
+        "f1": 0.7859,
+        "auroc": 0.8986,
+        "auprc": 0.7524,
+        "best_f1": 0.8
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 164,
+        "tp": 151,
+        "fp": 13,
+        "bleed_fp": 4,
+        "ood_fp": 4,
+        "prec": 0.9207,
+        "rec": 0.6509,
+        "f1": 0.7626,
+        "auroc": 0.8877,
+        "auprc": 0.7314,
+        "best_f1": 0.785
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 190,
+        "tp": 166,
+        "fp": 24,
+        "bleed_fp": 5,
+        "ood_fp": 5,
+        "prec": 0.8737,
+        "rec": 0.7155,
+        "f1": 0.7867,
+        "auroc": 0.8973,
+        "auprc": 0.7541,
+        "best_f1": 0.799
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 162,
+        "tp": 150,
+        "fp": 12,
+        "bleed_fp": 3,
+        "ood_fp": 4,
+        "prec": 0.9259,
+        "rec": 0.6466,
+        "f1": 0.7614,
+        "auroc": 0.8906,
+        "auprc": 0.7357,
+        "best_f1": 0.7906
+      }
+    }
+  },
+  "mt_12s_16s_syn": {
+    "mode": "SYNTHETIC-PRIORS",
+    "reads": 11777,
+    "universe": 5426,
+    "modeled_truth": 5,
+    "methods": {
+      "modkit adapt (r>=10%)": {
+        "calls": 70,
+        "tp": 4,
+        "fp": 66,
+        "ood_pos_called": 3,
+        "prec": 0.0571,
+        "rec": 0.8,
+        "f1": 0.1067,
+        "auroc": 0.9412,
+        "auprc": 0.3742
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 24,
+        "tp": 4,
+        "fp": 20,
+        "ood_pos_called": 3,
+        "prec": 0.1667,
+        "rec": 0.8,
+        "f1": 0.2759,
+        "auroc": 0.9463,
+        "auprc": 0.4921
+      },
+      "modkit@0.90 (r>=10%)": {
+        "calls": 8,
+        "tp": 4,
+        "fp": 4,
+        "ood_pos_called": 1,
+        "prec": 0.5,
+        "rec": 0.8,
+        "f1": 0.6154,
+        "auroc": 0.9709,
+        "auprc": 0.6356
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 11,
+        "tp": 4,
+        "fp": 7,
+        "ood_pos_called": 0,
+        "prec": 0.3636,
+        "rec": 0.8,
+        "f1": 0.5,
+        "auroc": 0.9929,
+        "auprc": 0.7151
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 10,
+        "tp": 4,
+        "fp": 6,
+        "ood_pos_called": 0,
+        "prec": 0.4,
+        "rec": 0.8,
+        "f1": 0.5333,
+        "auroc": 0.9976,
+        "auprc": 0.7245
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 11,
+        "tp": 4,
+        "fp": 7,
+        "ood_pos_called": 0,
+        "prec": 0.3636,
+        "rec": 0.8,
+        "f1": 0.5,
+        "auroc": 0.9943,
+        "auprc": 0.7164
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 10,
+        "tp": 4,
+        "fp": 6,
+        "ood_pos_called": 0,
+        "prec": 0.4,
+        "rec": 0.8,
+        "f1": 0.5333,
+        "auroc": 0.9976,
+        "auprc": 0.7247
+      }
+    },
+    "canonical_sites": {
+      "12S_m5U429(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.1263,
+        "max_r98": 0.0186,
+        "cigar_err": 0.0136,
+        "ood_warn": false
+      },
+      "12S_m4C839(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.0182,
+        "max_r98": 0.0006,
+        "cigar_err": 0.0282,
+        "ood_warn": false
+      },
+      "12S_m5C841(MODELED)": {
+        "called_mods": [
+          "m5C"
+        ],
+        "max_r80": 0.2201,
+        "max_r98": 0.0877,
+        "cigar_err": 0.0164,
+        "ood_warn": false
+      },
+      "12S_m62A936(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.1142,
+        "max_r98": 0.0405,
+        "cigar_err": 0.0346,
+        "ood_warn": false
+      },
+      "12S_m62A937(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.15,
+        "max_r98": 0.0367,
+        "cigar_err": 0.0154,
+        "ood_warn": false
+      },
+      "16S_m1A947(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.0184,
+        "max_r98": 0.0068,
+        "cigar_err": 0.5191,
+        "ood_warn": true
+      },
+      "16S_Gm1145(MODELED)": {
+        "called_mods": [
+          "2OmeG"
+        ],
+        "max_r80": 0.3377,
+        "max_r98": 0.2849,
+        "cigar_err": 0.0261,
+        "ood_warn": false
+      },
+      "16S_Um1369(MODELED_DIMER)": {
+        "called_mods": [],
+        "max_r80": 0.0038,
+        "max_r98": 0.0031,
+        "cigar_err": 0.0043,
+        "ood_warn": false
+      },
+      "16S_Gm1370(MODELED_DIMER)": {
+        "called_mods": [
+          "2OmeG"
+        ],
+        "max_r80": 0.687,
+        "max_r98": 0.6751,
+        "cigar_err": 0.0025,
+        "ood_warn": false
+      },
+      "16S_pseU1397(MODELED)": {
+        "called_mods": [
+          "pseU"
+        ],
+        "max_r80": 0.106,
+        "max_r98": 0.0894,
+        "cigar_err": 0.0482,
+        "ood_warn": false
+      }
+    }
+  },
+  "mt_12s_16s_pf": {
+    "mode": "PRIOR-FREE",
+    "reads": 11777,
+    "universe": 5426,
+    "modeled_truth": 5,
+    "methods": {
+      "modkit adapt (r>=10%)": {
+        "calls": 70,
+        "tp": 4,
+        "fp": 66,
+        "ood_pos_called": 3,
+        "prec": 0.0571,
+        "rec": 0.8,
+        "f1": 0.1067,
+        "auroc": 0.9412,
+        "auprc": 0.3742
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 24,
+        "tp": 4,
+        "fp": 20,
+        "ood_pos_called": 3,
+        "prec": 0.1667,
+        "rec": 0.8,
+        "f1": 0.2759,
+        "auroc": 0.9463,
+        "auprc": 0.4921
+      },
+      "modkit@0.90 (r>=10%)": {
+        "calls": 8,
+        "tp": 4,
+        "fp": 4,
+        "ood_pos_called": 1,
+        "prec": 0.5,
+        "rec": 0.8,
+        "f1": 0.6154,
+        "auroc": 0.9709,
+        "auprc": 0.6356
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 11,
+        "tp": 4,
+        "fp": 7,
+        "ood_pos_called": 0,
+        "prec": 0.3636,
+        "rec": 0.8,
+        "f1": 0.5,
+        "auroc": 0.9929,
+        "auprc": 0.7151
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 10,
+        "tp": 4,
+        "fp": 6,
+        "ood_pos_called": 0,
+        "prec": 0.4,
+        "rec": 0.8,
+        "f1": 0.5333,
+        "auroc": 0.9976,
+        "auprc": 0.7245
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 11,
+        "tp": 4,
+        "fp": 7,
+        "ood_pos_called": 0,
+        "prec": 0.3636,
+        "rec": 0.8,
+        "f1": 0.5,
+        "auroc": 0.9931,
+        "auprc": 0.7152
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 10,
+        "tp": 4,
+        "fp": 6,
+        "ood_pos_called": 0,
+        "prec": 0.4,
+        "rec": 0.8,
+        "f1": 0.5333,
+        "auroc": 0.9976,
+        "auprc": 0.7247
+      }
+    },
+    "canonical_sites": {
+      "12S_m5U429(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.1263,
+        "max_r98": 0.0186,
+        "cigar_err": 0.0136,
+        "ood_warn": false
+      },
+      "12S_m4C839(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.0182,
+        "max_r98": 0.0006,
+        "cigar_err": 0.0282,
+        "ood_warn": false
+      },
+      "12S_m5C841(MODELED)": {
+        "called_mods": [
+          "m5C"
+        ],
+        "max_r80": 0.2201,
+        "max_r98": 0.0877,
+        "cigar_err": 0.0164,
+        "ood_warn": false
+      },
+      "12S_m62A936(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.1142,
+        "max_r98": 0.0405,
+        "cigar_err": 0.0346,
+        "ood_warn": false
+      },
+      "12S_m62A937(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.15,
+        "max_r98": 0.0367,
+        "cigar_err": 0.0154,
+        "ood_warn": false
+      },
+      "16S_m1A947(OOD)": {
+        "called_mods": [],
+        "max_r80": 0.0184,
+        "max_r98": 0.0068,
+        "cigar_err": 0.5191,
+        "ood_warn": true
+      },
+      "16S_Gm1145(MODELED)": {
+        "called_mods": [
+          "2OmeG"
+        ],
+        "max_r80": 0.3377,
+        "max_r98": 0.2849,
+        "cigar_err": 0.0261,
+        "ood_warn": false
+      },
+      "16S_Um1369(MODELED_DIMER)": {
+        "called_mods": [],
+        "max_r80": 0.0038,
+        "max_r98": 0.0031,
+        "cigar_err": 0.0043,
+        "ood_warn": false
+      },
+      "16S_Gm1370(MODELED_DIMER)": {
+        "called_mods": [
+          "2OmeG"
+        ],
+        "max_r80": 0.687,
+        "max_r98": 0.6751,
+        "cigar_err": 0.0025,
+        "ood_warn": false
+      },
+      "16S_pseU1397(MODELED)": {
+        "called_mods": [
+          "pseU"
+        ],
+        "max_r80": 0.106,
+        "max_r98": 0.0894,
+        "cigar_err": 0.0482,
+        "ood_warn": false
+      }
+    }
+  }
+}

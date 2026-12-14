@@ -1,0 +1,430 @@
+{
+  "dataset": "HG002_6CHROM",
+  "chroms": [
+    "chr9",
+    "chr16",
+    "chr19",
+    "chr20",
+    "chr21",
+    "chr22"
+  ],
+  "per_chrom_reads": {
+    "chr9": 90618,
+    "chr16": 112655,
+    "chr19": 215273,
+    "chr20": 51726,
+    "chr21": 15772,
+    "chr22": 94383
+  },
+  "prior_free": true,
+  "reads": 580427,
+  "cis_pairs": 1676,
+  "channels": {
+    "GLORI m6A": {
+      "modkit adapt (med p10=0.80)": {
+        "calls": 33061,
+        "tp": 12874,
+        "prec": 0.3894,
+        "rec": 0.7647,
+        "f1": 0.516,
+        "auroc": 0.9499,
+        "auprc": 0.613,
+        "best_f1": 0.6095
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 22031,
+        "tp": 12645,
+        "prec": 0.574,
+        "rec": 0.7511,
+        "f1": 0.6507,
+        "auroc": 0.9536,
+        "auprc": 0.6899,
+        "best_f1": 0.6931
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 21173,
+        "tp": 14238,
+        "prec": 0.6725,
+        "rec": 0.8457,
+        "f1": 0.7492,
+        "auroc": 0.957,
+        "auprc": 0.7638,
+        "best_f1": 0.7742
+      },
+      "modkit@0.98 + 9mer gIVT sub": {
+        "calls": 20392,
+        "tp": 14152,
+        "prec": 0.694,
+        "rec": 0.8406,
+        "f1": 0.7603,
+        "auroc": 0.9571,
+        "auprc": 0.7645,
+        "best_f1": 0.7743
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 20175,
+        "tp": 14114,
+        "prec": 0.6996,
+        "rec": 0.8384,
+        "f1": 0.7627,
+        "auroc": 0.9572,
+        "auprc": 0.7652,
+        "best_f1": 0.7751
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 20287,
+        "tp": 14106,
+        "prec": 0.6953,
+        "rec": 0.8379,
+        "f1": 0.76,
+        "auroc": 0.9566,
+        "auprc": 0.7636,
+        "best_f1": 0.773
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 20110,
+        "tp": 14084,
+        "prec": 0.7003,
+        "rec": 0.8366,
+        "f1": 0.7624,
+        "auroc": 0.9567,
+        "auprc": 0.7642,
+        "best_f1": 0.774
+      },
+      "quant": {
+        "modkit adapt raw": {
+          "r": 0.9543,
+          "rho": 0.9065,
+          "mae": 0.0709,
+          "bias": -0.0328,
+          "n": 12865
+        },
+        "modkit r80 raw": {
+          "r": 0.9512,
+          "rho": 0.9048,
+          "mae": 0.0742,
+          "bias": -0.0449,
+          "n": 12865
+        },
+        "modkit r90 raw": {
+          "r": 0.9484,
+          "rho": 0.9022,
+          "mae": 0.0776,
+          "bias": -0.0517,
+          "n": 12865
+        },
+        "PhasedDeconv pi_unshrunk": {
+          "r": 0.9513,
+          "rho": 0.9017,
+          "mae": 0.0726,
+          "bias": -0.0352,
+          "n": 12865
+        }
+      }
+    },
+    "UBS-seq m5C": {
+      "modkit adapt (med p10=0.74)": {
+        "calls": 57158,
+        "tp": 97,
+        "prec": 0.0017,
+        "rec": 0.1617,
+        "f1": 0.0034,
+        "auroc": 0.726,
+        "auprc": 0.0012,
+        "best_f1": 0.0047
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 20472,
+        "tp": 60,
+        "prec": 0.0029,
+        "rec": 0.1,
+        "f1": 0.0057,
+        "auroc": 0.7361,
+        "auprc": 0.0017,
+        "best_f1": 0.0127
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 3197,
+        "tp": 62,
+        "prec": 0.0194,
+        "rec": 0.1033,
+        "f1": 0.0327,
+        "auroc": 0.7567,
+        "auprc": 0.0129,
+        "best_f1": 0.0571
+      },
+      "modkit@0.98 + 9mer gIVT sub": {
+        "calls": 2449,
+        "tp": 59,
+        "prec": 0.0241,
+        "rec": 0.0983,
+        "f1": 0.0387,
+        "auroc": 0.756,
+        "auprc": 0.013,
+        "best_f1": 0.0579
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 127,
+        "tp": 36,
+        "prec": 0.2835,
+        "rec": 0.06,
+        "f1": 0.099,
+        "auroc": 0.7488,
+        "auprc": 0.0179,
+        "best_f1": 0.0716
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 1667,
+        "tp": 59,
+        "prec": 0.0354,
+        "rec": 0.0983,
+        "f1": 0.0521,
+        "auroc": 0.757,
+        "auprc": 0.0216,
+        "best_f1": 0.0747
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 61,
+        "tp": 35,
+        "prec": 0.5738,
+        "rec": 0.0583,
+        "f1": 0.1059,
+        "auroc": 0.75,
+        "auprc": 0.0288,
+        "best_f1": 0.0939
+      },
+      "quant": {
+        "modkit adapt raw": {
+          "r": 0.6739,
+          "rho": 0.5275,
+          "mae": 0.1427,
+          "bias": -0.1195,
+          "n": 104
+        },
+        "modkit r80 raw": {
+          "r": 0.7778,
+          "rho": 0.5639,
+          "mae": 0.1508,
+          "bias": -0.1483,
+          "n": 104
+        },
+        "modkit r90 raw": {
+          "r": 0.7867,
+          "rho": 0.5613,
+          "mae": 0.1635,
+          "bias": -0.1634,
+          "n": 104
+        },
+        "PhasedDeconv pi_unshrunk": {
+          "r": 0.7176,
+          "rho": 0.5167,
+          "mae": 0.1429,
+          "bias": -0.1286,
+          "n": 104
+        }
+      }
+    },
+    "BID-seq pseU": {
+      "modkit adapt (med p10=0.78)": {
+        "calls": 21883,
+        "tp": 29,
+        "prec": 0.0013,
+        "rec": 0.0932,
+        "f1": 0.0026,
+        "auroc": 0.5939,
+        "auprc": 0.0006,
+        "best_f1": 0.0066
+      },
+      "modkit@0.80 (r>=10%)": {
+        "calls": 7363,
+        "tp": 28,
+        "prec": 0.0038,
+        "rec": 0.09,
+        "f1": 0.0073,
+        "auroc": 0.5962,
+        "auprc": 0.0033,
+        "best_f1": 0.0335
+      },
+      "modkit@0.98 (r>=5%)": {
+        "calls": 698,
+        "tp": 44,
+        "prec": 0.063,
+        "rec": 0.1415,
+        "f1": 0.0872,
+        "auroc": 0.6199,
+        "auprc": 0.0336,
+        "best_f1": 0.1153
+      },
+      "modkit@0.98 + 9mer gIVT sub": {
+        "calls": 528,
+        "tp": 44,
+        "prec": 0.0833,
+        "rec": 0.1415,
+        "f1": 0.1049,
+        "auroc": 0.6189,
+        "auprc": 0.0341,
+        "best_f1": 0.1163
+      },
+      "Shape-only (unph DBH)": {
+        "calls": 184,
+        "tp": 41,
+        "prec": 0.2228,
+        "rec": 0.1318,
+        "f1": 0.1657,
+        "auroc": 0.6198,
+        "auprc": 0.0377,
+        "best_f1": 0.1254
+      },
+      "Phased-only (Stage-1)": {
+        "calls": 416,
+        "tp": 42,
+        "prec": 0.101,
+        "rec": 0.135,
+        "f1": 0.1155,
+        "auroc": 0.6175,
+        "auprc": 0.0345,
+        "best_f1": 0.1174
+      },
+      "PhasedDeconv (1-stage DBH)": {
+        "calls": 184,
+        "tp": 41,
+        "prec": 0.2228,
+        "rec": 0.1318,
+        "f1": 0.1657,
+        "auroc": 0.6182,
+        "auprc": 0.0377,
+        "best_f1": 0.1255
+      },
+      "quant": {
+        "modkit adapt raw": {
+          "r": 0.4444,
+          "rho": 0.258,
+          "mae": 0.2212,
+          "bias": -0.2177,
+          "n": 287
+        },
+        "modkit r80 raw": {
+          "r": 0.448,
+          "rho": 0.2493,
+          "mae": 0.2239,
+          "bias": -0.2214,
+          "n": 287
+        },
+        "modkit r90 raw": {
+          "r": 0.4495,
+          "rho": 0.2536,
+          "mae": 0.2255,
+          "bias": -0.2233,
+          "n": 287
+        },
+        "PhasedDeconv pi_unshrunk": {
+          "r": 0.4395,
+          "rho": 0.2401,
+          "mae": 0.2218,
+          "bias": -0.2182,
+          "n": 287
+        }
+      }
+    }
+  },
+  "modkit_2d_pareto": {
+    "GLORI m6A": {
+      "oracle_best_f1": {
+        "ml": "r98",
+        "stoich": 0.08,
+        "calls": 16697,
+        "tp": 12954,
+        "prec": 0.7758,
+        "rec": 0.7695,
+        "f1": 0.7726
+      },
+      "oracle_best_prec_at_pd_rec": {
+        "ml": "r98",
+        "stoich": 0.05,
+        "calls": 21173,
+        "tp": 14238,
+        "prec": 0.6725,
+        "rec": 0.8457,
+        "f1": 0.7492
+      }
+    },
+    "UBS-seq m5C": {
+      "oracle_best_f1": {
+        "ml": "r98",
+        "stoich": 0.1,
+        "calls": 493,
+        "tp": 31,
+        "prec": 0.0629,
+        "rec": 0.0517,
+        "f1": 0.0567
+      },
+      "oracle_best_prec_at_pd_rec": {
+        "ml": "r98",
+        "stoich": 0.08,
+        "calls": 951,
+        "tp": 35,
+        "prec": 0.0368,
+        "rec": 0.0583,
+        "f1": 0.0451
+      }
+    },
+    "BID-seq pseU": {
+      "oracle_best_f1": {
+        "ml": "r98",
+        "stoich": 0.1,
+        "calls": 140,
+        "tp": 26,
+        "prec": 0.1857,
+        "rec": 0.0836,
+        "f1": 0.1153
+      },
+      "oracle_best_prec_at_pd_rec": {
+        "ml": "r98",
+        "stoich": 0.05,
+        "calls": 698,
+        "tp": 44,
+        "prec": 0.063,
+        "rec": 0.1415,
+        "f1": 0.0872
+      }
+    }
+  },
+  "drach_p1_ghost_audit": {
+    "n": 8497,
+    "adapt": 4577,
+    "r80": 3143,
+    "r80_ivt": 2829,
+    "r90": 1668,
+    "r98": 852,
+    "r98_ivt": 783,
+    "shape": 53,
+    "phased": 31,
+    "pd": 2
+  },
+  "precision_fisher_pd_vs_shape": {
+    "GLORI m6A": {
+      "pd_tp": 14084,
+      "pd_fp": 6026,
+      "sh_tp": 14114,
+      "sh_fp": 6061,
+      "fisher_p": 0.8704594805694463,
+      "odds_ratio": 1.004
+    },
+    "UBS-seq m5C": {
+      "pd_tp": 35,
+      "pd_fp": 26,
+      "sh_tp": 36,
+      "sh_fp": 91,
+      "fisher_p": 0.00019298655834799067,
+      "odds_ratio": 3.358
+    },
+    "BID-seq pseU": {
+      "pd_tp": 41,
+      "pd_fp": 143,
+      "sh_tp": 41,
+      "sh_fp": 143,
+      "fisher_p": 0.9999999999997671,
+      "odds_ratio": 1.0
+    }
+  }
+}

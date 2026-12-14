@@ -1,0 +1,16 @@
+[package]
+name = "phaseddeconv-rs"
+version = "1.0.0"
+edition = "2021"
+description = "Zero-crate high-performance Rust engine for PhasedDeconv: zero-IVT post-Dorado ONT SQK-RNA004 multi-modification calibration, read-level crosstalk deconvolution, and single-molecule cis co-modification."
+license = "MIT"
+
+[[bin]]
+name = "phaseddeconv-rs"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

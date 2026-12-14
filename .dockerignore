@@ -1,0 +1,15 @@
+data/
+results/
+figures/
+manuscript/
+minimap2-*
+__pycache__/
+*.pyc
+*.pyo
+*.bam
+*.bai
+*.bin
+*.fa
+*.fa.gz
+*.tar.bz2
+.git/

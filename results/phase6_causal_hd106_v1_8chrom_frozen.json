@@ -1,0 +1,1038 @@
+{
+  "dmso_bam": "dmso_v6_v1_hg38.bam",
+  "stm_bam": "stm2457_v6_v1_hg38.bam",
+  "modes": {
+    "synthetic_priors": {
+      "dmso_reads": 7719,
+      "dmso_cis": 4,
+      "stm_reads": 6368,
+      "stm_cis": 0,
+      "dmso_truth": {
+        "GLORI_m6A": {
+          "universe": 9955,
+          "covered_truth": 53,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 435,
+              "tp": 36,
+              "prec": 0.0828,
+              "rec": 0.6792,
+              "f1": 0.1475,
+              "auroc": 0.8575,
+              "auprc": 0.2757
+            },
+            "modkit_80": {
+              "calls": 163,
+              "tp": 36,
+              "prec": 0.2209,
+              "rec": 0.6792,
+              "f1": 0.3333,
+              "auroc": 0.8737,
+              "auprc": 0.4921
+            },
+            "modkit_98": {
+              "calls": 75,
+              "tp": 37,
+              "prec": 0.4933,
+              "rec": 0.6981,
+              "f1": 0.5781,
+              "auroc": 0.8897,
+              "auprc": 0.6705
+            },
+            "shape_only": {
+              "calls": 58,
+              "tp": 36,
+              "prec": 0.6207,
+              "rec": 0.6792,
+              "f1": 0.6486,
+              "auroc": 0.8899,
+              "auprc": 0.6778
+            },
+            "phaseddeconv": {
+              "calls": 58,
+              "tp": 36,
+              "prec": 0.6207,
+              "rec": 0.6792,
+              "f1": 0.6486,
+              "auroc": 0.8899,
+              "auprc": 0.6773
+            }
+          }
+        },
+        "UBSseq_m5C": {
+          "universe": 10565,
+          "covered_truth": 27,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 501,
+              "tp": 1,
+              "prec": 0.002,
+              "rec": 0.037,
+              "f1": 0.0038,
+              "auroc": 0.5372,
+              "auprc": 0.0052
+            },
+            "modkit_80": {
+              "calls": 168,
+              "tp": 1,
+              "prec": 0.006,
+              "rec": 0.037,
+              "f1": 0.0103,
+              "auroc": 0.5596,
+              "auprc": 0.0066
+            },
+            "modkit_98": {
+              "calls": 34,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5567,
+              "auprc": 0.0036
+            },
+            "shape_only": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5574,
+              "auprc": 0.0039
+            },
+            "phaseddeconv": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5578,
+              "auprc": 0.004
+            }
+          }
+        },
+        "BIDseq_pseU": {
+          "universe": 8488,
+          "covered_truth": 9,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 308,
+              "tp": 1,
+              "prec": 0.0032,
+              "rec": 0.1111,
+              "f1": 0.0063,
+              "auroc": 0.5702,
+              "auprc": 0.0171
+            },
+            "modkit_80": {
+              "calls": 98,
+              "tp": 1,
+              "prec": 0.0102,
+              "rec": 0.1111,
+              "f1": 0.0187,
+              "auroc": 0.5957,
+              "auprc": 0.0033
+            },
+            "modkit_98": {
+              "calls": 12,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5466,
+              "auprc": 0.0041
+            },
+            "shape_only": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5472,
+              "auprc": 0.0089
+            },
+            "phaseddeconv": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5472,
+              "auprc": 0.0089
+            }
+          }
+        },
+        "2Ome_all4_calls": {
+          "modkit_80": 138,
+          "phaseddeconv": 4,
+          "reduction_pct": 97.1
+        }
+      },
+      "stm_truth": {
+        "GLORI_m6A": {
+          "universe": 7578,
+          "covered_truth": 45,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 157,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5673,
+              "auprc": 0.007
+            },
+            "modkit_80": {
+              "calls": 53,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5872,
+              "auprc": 0.0085
+            },
+            "modkit_98": {
+              "calls": 7,
+              "tp": 2,
+              "prec": 0.2857,
+              "rec": 0.0444,
+              "f1": 0.0769,
+              "auroc": 0.6008,
+              "auprc": 0.0429
+            },
+            "shape_only": {
+              "calls": 2,
+              "tp": 2,
+              "prec": 1.0,
+              "rec": 0.0444,
+              "f1": 0.0851,
+              "auroc": 0.6008,
+              "auprc": 0.0542
+            },
+            "phaseddeconv": {
+              "calls": 2,
+              "tp": 2,
+              "prec": 1.0,
+              "rec": 0.0444,
+              "f1": 0.0851,
+              "auroc": 0.6008,
+              "auprc": 0.0542
+            }
+          }
+        },
+        "UBSseq_m5C": {
+          "universe": 8054,
+          "covered_truth": 27,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 386,
+              "tp": 2,
+              "prec": 0.0052,
+              "rec": 0.0741,
+              "f1": 0.0097,
+              "auroc": 0.6161,
+              "auprc": 0.0049
+            },
+            "modkit_80": {
+              "calls": 118,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.6118,
+              "auprc": 0.0051
+            },
+            "modkit_98": {
+              "calls": 14,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5782,
+              "auprc": 0.0094
+            },
+            "shape_only": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5788,
+              "auprc": 0.0153
+            },
+            "phaseddeconv": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5789,
+              "auprc": 0.0153
+            }
+          }
+        },
+        "BIDseq_pseU": {
+          "universe": 6126,
+          "covered_truth": 7,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 143,
+              "tp": 1,
+              "prec": 0.007,
+              "rec": 0.1429,
+              "f1": 0.0133,
+              "auroc": 0.5074,
+              "auprc": 0.0486
+            },
+            "modkit_80": {
+              "calls": 35,
+              "tp": 1,
+              "prec": 0.0286,
+              "rec": 0.1429,
+              "f1": 0.0476,
+              "auroc": 0.5229,
+              "auprc": 0.0367
+            },
+            "modkit_98": {
+              "calls": 6,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5644,
+              "auprc": 0.0038
+            },
+            "shape_only": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5637,
+              "auprc": 0.0027
+            },
+            "phaseddeconv": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5637,
+              "auprc": 0.0027
+            }
+          }
+        },
+        "2Ome_all4_calls": {
+          "modkit_80": 91,
+          "phaseddeconv": 0,
+          "reduction_pct": 100.0
+        }
+      },
+      "causal_analysis": {
+        "mode": "synthetic_priors",
+        "positive_control_m6A_DRACH": {
+          "n_paired": 548,
+          "n_active_dmso_r80_ge20": 15,
+          "dmso_called_pd": 35,
+          "stm_called_pd": 2,
+          "dmso_called_mk80": 27,
+          "stm_called_mk80": 0,
+          "active_mean_r80_dmso": 0.5187,
+          "active_mean_r80_stm": 0.0288,
+          "active_r80_rel_drop_pct": 94.45,
+          "active_mean_pi_dmso": 0.5349,
+          "active_mean_pi_stm": 0.0315,
+          "active_pi_rel_drop_pct": 94.1,
+          "wilcoxon_p": 0.0006549583433856972
+        },
+        "positive_control_m6A_GLORI": {
+          "n_paired": 34,
+          "n_active_dmso_r80_ge20": 15,
+          "dmso_called_pd": 25,
+          "stm_called_pd": 2,
+          "dmso_called_mk80": 24,
+          "stm_called_mk80": 0,
+          "active_mean_r80_dmso": 0.5187,
+          "active_mean_r80_stm": 0.0288,
+          "active_r80_rel_drop_pct": 94.45,
+          "active_mean_pi_dmso": 0.5349,
+          "active_mean_pi_stm": 0.0315,
+          "active_pi_rel_drop_pct": 94.1,
+          "wilcoxon_p": 0.0006549583433856972
+        },
+        "causal_drach_p1_m5C_ghosts": {
+          "n_paired_drach_p1_non_ubs": 14,
+          "dmso_calls": {
+            "modkit_adapt": 9,
+            "modkit_80": 7,
+            "modkit_90": 1,
+            "modkit_98": 1,
+            "shape_only": 0,
+            "phased_only": 0,
+            "phaseddeconv": 0
+          },
+          "stm_calls": {
+            "modkit_adapt": 0,
+            "modkit_80": 0,
+            "modkit_90": 0,
+            "modkit_98": 0,
+            "shape_only": 0,
+            "phased_only": 0,
+            "phaseddeconv": 0
+          },
+          "modkit80_dmso_ghost_fate_under_stm2457": {
+            "n_dmso_mk80_ghosts": 7,
+            "vanished_below_10pct_in_stm": 7,
+            "vanished_pct": 100.0,
+            "dropped_in_stm_count": 7,
+            "mean_r80_dmso": 0.1476,
+            "mean_r80_stm": 0.0205,
+            "rel_drop_pct": 86.12,
+            "wilcoxon_p": 0.01796047752607878,
+            "phaseddeconv_already_rejected_in_dmso": 7,
+            "phaseddeconv_preemptive_rejection_pct": 100.0
+          },
+          "causal_dose_response_delta_m6A_vs_delta_m5C": {
+            "n_all_paired": 14,
+            "pearson_r": 0.0976,
+            "pearson_p": 0.7452574573817285,
+            "spearman_rho": -0.1012,
+            "spearman_p": 0.7362454617582135,
+            "nonzero_dmso_m5c_ge5pct": {
+              "n": 10,
+              "pearson_r": 0.2087,
+              "pearson_p": 0.5751176473727696,
+              "spearman_rho": 0.0182,
+              "spearman_p": 0.9616286792983851
+            }
+          }
+        },
+        "causal_all_non_m6A_neighbors_d4": {
+          "n_paired": 220,
+          "dmso_mk80": 8,
+          "stm_mk80": 0,
+          "dmso_pd": 0,
+          "stm_pd": 0,
+          "ghost_vanished_in_stm": 8,
+          "ghost_vanished_pct": 100.0,
+          "ghost_mean_r80_dmso": 0.1437,
+          "ghost_mean_r80_stm": 0.0222,
+          "ghost_rel_drop_pct": 84.52,
+          "ghost_wilcoxon_p": 0.01171868559976864,
+          "pd_preemptive_rejected_in_dmso": 8,
+          "pd_preemptive_rejected_pct": 100.0,
+          "dose_response_ge5pct": {
+            "n": 14,
+            "pearson_r": -0.0029,
+            "pearson_p": 0.9923708772062462,
+            "spearman_rho": -0.0815,
+            "spearman_p": 0.7864686369099735
+          }
+        },
+        "causal_2ome_neighbors_d4": {
+          "n_paired": 131,
+          "dmso_mk80": 1,
+          "stm_mk80": 0,
+          "dmso_pd": 0,
+          "stm_pd": 0,
+          "ghost_vanished_in_stm": 1,
+          "ghost_vanished_pct": 100.0,
+          "ghost_mean_r80_dmso": 0.1163,
+          "ghost_mean_r80_stm": 0.0345,
+          "ghost_rel_drop_pct": 70.34,
+          "ghost_wilcoxon_p": 1.0,
+          "pd_preemptive_rejected_in_dmso": 1,
+          "pd_preemptive_rejected_pct": 100.0
+        },
+        "spatial_control_distant_2ome": {
+          "n_paired_distant_2ome": 28963,
+          "dmso_mk80": 82,
+          "stm_mk80": 88,
+          "dmso_pd": 3,
+          "stm_pd": 0,
+          "mean_r80_dmso": 0.1356,
+          "mean_r80_stm": 0.0744,
+          "rel_change_pct": -45.16,
+          "mwu_near_drop_vs_distant_p": 0.40112440427359763,
+          "mean_delta_near_2ome": -0.0818,
+          "mean_delta_distant_2ome": -0.0612
+        },
+        "causal_hotspots_by_ch_d": {
+          "m5C_d=+1": {
+            "n_paired": 14,
+            "dmso_mk80": 7,
+            "stm_mk80": 0,
+            "dmso_pd": 0,
+            "stm_pd": 0,
+            "ghost_vanished_in_stm": 7,
+            "ghost_vanished_pct": 100.0,
+            "ghost_mean_r80_dmso": 0.1476,
+            "ghost_mean_r80_stm": 0.0205,
+            "ghost_rel_drop_pct": 86.12,
+            "ghost_wilcoxon_p": 0.01796047752607878,
+            "pd_preemptive_rejected_in_dmso": 7,
+            "pd_preemptive_rejected_pct": 100.0,
+            "dose_response_ge5pct": {
+              "n": 10,
+              "pearson_r": 0.2087,
+              "pearson_p": 0.5751176473727696,
+              "spearman_rho": 0.0182,
+              "spearman_p": 0.9616286792983851
+            }
+          }
+        },
+        "true_ubsseq_m5C_invariance": {
+          "n_paired_ubs_m5c": 27,
+          "dmso_called_pd": 0,
+          "stm_called_pd": 0,
+          "both_called_pd": 0,
+          "dmso_called_mk80": 1,
+          "stm_called_mk80": 0,
+          "n_active": 1,
+          "mean_r80_dmso": 0.2419,
+          "mean_r80_stm": 0.0857,
+          "delta_r80": -0.1562,
+          "mean_pi_dmso": 0.4286,
+          "mean_pi_stm": 0.1364,
+          "delta_pi": -0.2922,
+          "wilcoxon_pi_p": 1.0,
+          "mwu_drach_p1_drop_vs_ubs_m5c_p": 0.8623832379625829,
+          "mean_delta_r80_drach_p1_ghosts": -0.1271,
+          "mean_delta_r80_ubs_true_m5c": -0.1562
+        },
+        "nsun2_grich_m5C_invariance": {
+          "n_paired_grich": 950,
+          "dmso_called_pd": 1,
+          "retained_in_stm_pd": 1,
+          "mean_pi_dmso": 0.1143,
+          "mean_pi_stm": 0.1026,
+          "delta_pi": -0.0117
+        },
+        "bidseq_pseU_invariance": {
+          "n_paired_bid_pseu": 7,
+          "dmso_called_pd": 0,
+          "stm_called_pd": 0,
+          "n_active": 1,
+          "mean_pi_dmso": 0.5714,
+          "mean_pi_stm": 0.7333,
+          "delta_pi": 0.1619
+        }
+      }
+    },
+    "prior_free": {
+      "dmso_reads": 7719,
+      "dmso_cis": 4,
+      "stm_reads": 6368,
+      "stm_cis": 0,
+      "dmso_truth": {
+        "GLORI_m6A": {
+          "universe": 9955,
+          "covered_truth": 53,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 435,
+              "tp": 36,
+              "prec": 0.0828,
+              "rec": 0.6792,
+              "f1": 0.1475,
+              "auroc": 0.8575,
+              "auprc": 0.2757
+            },
+            "modkit_80": {
+              "calls": 163,
+              "tp": 36,
+              "prec": 0.2209,
+              "rec": 0.6792,
+              "f1": 0.3333,
+              "auroc": 0.8737,
+              "auprc": 0.4921
+            },
+            "modkit_98": {
+              "calls": 75,
+              "tp": 37,
+              "prec": 0.4933,
+              "rec": 0.6981,
+              "f1": 0.5781,
+              "auroc": 0.8897,
+              "auprc": 0.6705
+            },
+            "shape_only": {
+              "calls": 60,
+              "tp": 37,
+              "prec": 0.6167,
+              "rec": 0.6981,
+              "f1": 0.6549,
+              "auroc": 0.89,
+              "auprc": 0.6791
+            },
+            "phaseddeconv": {
+              "calls": 60,
+              "tp": 37,
+              "prec": 0.6167,
+              "rec": 0.6981,
+              "f1": 0.6549,
+              "auroc": 0.89,
+              "auprc": 0.6783
+            }
+          }
+        },
+        "UBSseq_m5C": {
+          "universe": 10565,
+          "covered_truth": 27,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 501,
+              "tp": 1,
+              "prec": 0.002,
+              "rec": 0.037,
+              "f1": 0.0038,
+              "auroc": 0.5372,
+              "auprc": 0.0052
+            },
+            "modkit_80": {
+              "calls": 168,
+              "tp": 1,
+              "prec": 0.006,
+              "rec": 0.037,
+              "f1": 0.0103,
+              "auroc": 0.5596,
+              "auprc": 0.0066
+            },
+            "modkit_98": {
+              "calls": 34,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5567,
+              "auprc": 0.0036
+            },
+            "shape_only": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5572,
+              "auprc": 0.0038
+            },
+            "phaseddeconv": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5577,
+              "auprc": 0.0039
+            }
+          }
+        },
+        "BIDseq_pseU": {
+          "universe": 8488,
+          "covered_truth": 9,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 308,
+              "tp": 1,
+              "prec": 0.0032,
+              "rec": 0.1111,
+              "f1": 0.0063,
+              "auroc": 0.5702,
+              "auprc": 0.0171
+            },
+            "modkit_80": {
+              "calls": 98,
+              "tp": 1,
+              "prec": 0.0102,
+              "rec": 0.1111,
+              "f1": 0.0187,
+              "auroc": 0.5957,
+              "auprc": 0.0033
+            },
+            "modkit_98": {
+              "calls": 12,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5466,
+              "auprc": 0.0041
+            },
+            "shape_only": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5471,
+              "auprc": 0.0083
+            },
+            "phaseddeconv": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5471,
+              "auprc": 0.0083
+            }
+          }
+        },
+        "2Ome_all4_calls": {
+          "modkit_80": 138,
+          "phaseddeconv": 4,
+          "reduction_pct": 97.1
+        }
+      },
+      "stm_truth": {
+        "GLORI_m6A": {
+          "universe": 7578,
+          "covered_truth": 45,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 157,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5673,
+              "auprc": 0.007
+            },
+            "modkit_80": {
+              "calls": 53,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5872,
+              "auprc": 0.0085
+            },
+            "modkit_98": {
+              "calls": 7,
+              "tp": 2,
+              "prec": 0.2857,
+              "rec": 0.0444,
+              "f1": 0.0769,
+              "auroc": 0.6008,
+              "auprc": 0.0429
+            },
+            "shape_only": {
+              "calls": 2,
+              "tp": 2,
+              "prec": 1.0,
+              "rec": 0.0444,
+              "f1": 0.0851,
+              "auroc": 0.6014,
+              "auprc": 0.0618
+            },
+            "phaseddeconv": {
+              "calls": 2,
+              "tp": 2,
+              "prec": 1.0,
+              "rec": 0.0444,
+              "f1": 0.0851,
+              "auroc": 0.6014,
+              "auprc": 0.0618
+            }
+          }
+        },
+        "UBSseq_m5C": {
+          "universe": 8054,
+          "covered_truth": 27,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 386,
+              "tp": 2,
+              "prec": 0.0052,
+              "rec": 0.0741,
+              "f1": 0.0097,
+              "auroc": 0.6161,
+              "auprc": 0.0049
+            },
+            "modkit_80": {
+              "calls": 118,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.6118,
+              "auprc": 0.0051
+            },
+            "modkit_98": {
+              "calls": 14,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5782,
+              "auprc": 0.0094
+            },
+            "shape_only": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5788,
+              "auprc": 0.0155
+            },
+            "phaseddeconv": {
+              "calls": 1,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5788,
+              "auprc": 0.0155
+            }
+          }
+        },
+        "BIDseq_pseU": {
+          "universe": 6126,
+          "covered_truth": 7,
+          "methods": {
+            "modkit_adapt": {
+              "calls": 143,
+              "tp": 1,
+              "prec": 0.007,
+              "rec": 0.1429,
+              "f1": 0.0133,
+              "auroc": 0.5074,
+              "auprc": 0.0486
+            },
+            "modkit_80": {
+              "calls": 35,
+              "tp": 1,
+              "prec": 0.0286,
+              "rec": 0.1429,
+              "f1": 0.0476,
+              "auroc": 0.5229,
+              "auprc": 0.0367
+            },
+            "modkit_98": {
+              "calls": 6,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5644,
+              "auprc": 0.0038
+            },
+            "shape_only": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5636,
+              "auprc": 0.0027
+            },
+            "phaseddeconv": {
+              "calls": 2,
+              "tp": 0,
+              "prec": 0.0,
+              "rec": 0.0,
+              "f1": 0.0,
+              "auroc": 0.5636,
+              "auprc": 0.0027
+            }
+          }
+        },
+        "2Ome_all4_calls": {
+          "modkit_80": 91,
+          "phaseddeconv": 0,
+          "reduction_pct": 100.0
+        }
+      },
+      "causal_analysis": {
+        "mode": "prior_free",
+        "positive_control_m6A_DRACH": {
+          "n_paired": 548,
+          "n_active_dmso_r80_ge20": 15,
+          "dmso_called_pd": 37,
+          "stm_called_pd": 2,
+          "dmso_called_mk80": 27,
+          "stm_called_mk80": 0,
+          "active_mean_r80_dmso": 0.5187,
+          "active_mean_r80_stm": 0.0288,
+          "active_r80_rel_drop_pct": 94.45,
+          "active_mean_pi_dmso": 0.5349,
+          "active_mean_pi_stm": 0.0315,
+          "active_pi_rel_drop_pct": 94.1,
+          "wilcoxon_p": 0.0006549583433856972
+        },
+        "positive_control_m6A_GLORI": {
+          "n_paired": 34,
+          "n_active_dmso_r80_ge20": 15,
+          "dmso_called_pd": 26,
+          "stm_called_pd": 2,
+          "dmso_called_mk80": 24,
+          "stm_called_mk80": 0,
+          "active_mean_r80_dmso": 0.5187,
+          "active_mean_r80_stm": 0.0288,
+          "active_r80_rel_drop_pct": 94.45,
+          "active_mean_pi_dmso": 0.5349,
+          "active_mean_pi_stm": 0.0315,
+          "active_pi_rel_drop_pct": 94.1,
+          "wilcoxon_p": 0.0006549583433856972
+        },
+        "causal_drach_p1_m5C_ghosts": {
+          "n_paired_drach_p1_non_ubs": 14,
+          "dmso_calls": {
+            "modkit_adapt": 9,
+            "modkit_80": 7,
+            "modkit_90": 1,
+            "modkit_98": 1,
+            "shape_only": 0,
+            "phased_only": 0,
+            "phaseddeconv": 0
+          },
+          "stm_calls": {
+            "modkit_adapt": 0,
+            "modkit_80": 0,
+            "modkit_90": 0,
+            "modkit_98": 0,
+            "shape_only": 0,
+            "phased_only": 0,
+            "phaseddeconv": 0
+          },
+          "modkit80_dmso_ghost_fate_under_stm2457": {
+            "n_dmso_mk80_ghosts": 7,
+            "vanished_below_10pct_in_stm": 7,
+            "vanished_pct": 100.0,
+            "dropped_in_stm_count": 7,
+            "mean_r80_dmso": 0.1476,
+            "mean_r80_stm": 0.0205,
+            "rel_drop_pct": 86.12,
+            "wilcoxon_p": 0.01796047752607878,
+            "phaseddeconv_already_rejected_in_dmso": 7,
+            "phaseddeconv_preemptive_rejection_pct": 100.0
+          },
+          "causal_dose_response_delta_m6A_vs_delta_m5C": {
+            "n_all_paired": 14,
+            "pearson_r": 0.0976,
+            "pearson_p": 0.7452574573817285,
+            "spearman_rho": -0.1012,
+            "spearman_p": 0.7362454617582135,
+            "nonzero_dmso_m5c_ge5pct": {
+              "n": 10,
+              "pearson_r": 0.2087,
+              "pearson_p": 0.5751176473727696,
+              "spearman_rho": 0.0182,
+              "spearman_p": 0.9616286792983851
+            }
+          }
+        },
+        "causal_all_non_m6A_neighbors_d4": {
+          "n_paired": 220,
+          "dmso_mk80": 8,
+          "stm_mk80": 0,
+          "dmso_pd": 0,
+          "stm_pd": 0,
+          "ghost_vanished_in_stm": 8,
+          "ghost_vanished_pct": 100.0,
+          "ghost_mean_r80_dmso": 0.1437,
+          "ghost_mean_r80_stm": 0.0222,
+          "ghost_rel_drop_pct": 84.52,
+          "ghost_wilcoxon_p": 0.01171868559976864,
+          "pd_preemptive_rejected_in_dmso": 8,
+          "pd_preemptive_rejected_pct": 100.0,
+          "dose_response_ge5pct": {
+            "n": 14,
+            "pearson_r": -0.0029,
+            "pearson_p": 0.9923708772062462,
+            "spearman_rho": -0.0815,
+            "spearman_p": 0.7864686369099735
+          }
+        },
+        "causal_2ome_neighbors_d4": {
+          "n_paired": 131,
+          "dmso_mk80": 1,
+          "stm_mk80": 0,
+          "dmso_pd": 0,
+          "stm_pd": 0,
+          "ghost_vanished_in_stm": 1,
+          "ghost_vanished_pct": 100.0,
+          "ghost_mean_r80_dmso": 0.1163,
+          "ghost_mean_r80_stm": 0.0345,
+          "ghost_rel_drop_pct": 70.34,
+          "ghost_wilcoxon_p": 1.0,
+          "pd_preemptive_rejected_in_dmso": 1,
+          "pd_preemptive_rejected_pct": 100.0
+        },
+        "spatial_control_distant_2ome": {
+          "n_paired_distant_2ome": 28963,
+          "dmso_mk80": 82,
+          "stm_mk80": 88,
+          "dmso_pd": 3,
+          "stm_pd": 0,
+          "mean_r80_dmso": 0.1356,
+          "mean_r80_stm": 0.0744,
+          "rel_change_pct": -45.16,
+          "mwu_near_drop_vs_distant_p": 0.40112440427359763,
+          "mean_delta_near_2ome": -0.0818,
+          "mean_delta_distant_2ome": -0.0612
+        },
+        "causal_hotspots_by_ch_d": {
+          "m5C_d=+1": {
+            "n_paired": 14,
+            "dmso_mk80": 7,
+            "stm_mk80": 0,
+            "dmso_pd": 0,
+            "stm_pd": 0,
+            "ghost_vanished_in_stm": 7,
+            "ghost_vanished_pct": 100.0,
+            "ghost_mean_r80_dmso": 0.1476,
+            "ghost_mean_r80_stm": 0.0205,
+            "ghost_rel_drop_pct": 86.12,
+            "ghost_wilcoxon_p": 0.01796047752607878,
+            "pd_preemptive_rejected_in_dmso": 7,
+            "pd_preemptive_rejected_pct": 100.0,
+            "dose_response_ge5pct": {
+              "n": 10,
+              "pearson_r": 0.2087,
+              "pearson_p": 0.5751176473727696,
+              "spearman_rho": 0.0182,
+              "spearman_p": 0.9616286792983851
+            }
+          }
+        },
+        "true_ubsseq_m5C_invariance": {
+          "n_paired_ubs_m5c": 27,
+          "dmso_called_pd": 0,
+          "stm_called_pd": 0,
+          "both_called_pd": 0,
+          "dmso_called_mk80": 1,
+          "stm_called_mk80": 0,
+          "n_active": 1,
+          "mean_r80_dmso": 0.2419,
+          "mean_r80_stm": 0.0857,
+          "delta_r80": -0.1562,
+          "mean_pi_dmso": 0.4286,
+          "mean_pi_stm": 0.1364,
+          "delta_pi": -0.2922,
+          "wilcoxon_pi_p": 1.0,
+          "mwu_drach_p1_drop_vs_ubs_m5c_p": 0.8623832379625829,
+          "mean_delta_r80_drach_p1_ghosts": -0.1271,
+          "mean_delta_r80_ubs_true_m5c": -0.1562
+        },
+        "nsun2_grich_m5C_invariance": {
+          "n_paired_grich": 950,
+          "dmso_called_pd": 1,
+          "retained_in_stm_pd": 1,
+          "mean_pi_dmso": 0.1143,
+          "mean_pi_stm": 0.1026,
+          "delta_pi": -0.0117
+        },
+        "bidseq_pseU_invariance": {
+          "n_paired_bid_pseu": 7,
+          "dmso_called_pd": 0,
+          "stm_called_pd": 0,
+          "n_active": 1,
+          "mean_pi_dmso": 0.5714,
+          "mean_pi_stm": 0.7333,
+          "delta_pi": 0.1619
+        }
+      }
+    }
+  }
+}

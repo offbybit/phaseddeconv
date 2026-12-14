@@ -1,0 +1,2 @@
+# PhasedDeconv v1.0.0 runtime requirements (pure Python >= 3.9, zero GPU/pysam/scipy needed)
+numpy>=1.22

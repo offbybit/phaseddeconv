@@ -1,0 +1,45 @@
+name: CI (Python & Rust Unit Tests)
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  python-tests:
+    name: Python ${{ matrix.python-version }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements.txt && pip install --no-deps -e .
+      - run: python tests/test_core.py
+      - run: python examples/run_demo.py
+      - run: phaseddeconv --help
+
+  rust-tests:
+    name: Rust 100% Safe Build & Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - working-directory: rust
+        run: cargo test && cargo build --release
+      - shell: bash
+        run: |
+          if [ -f rust/target/release/phaseddeconv-rs.exe ]; then
+            ./rust/target/release/phaseddeconv-rs.exe --help
+          else
+            ./rust/target/release/phaseddeconv-rs --help
+          fi
